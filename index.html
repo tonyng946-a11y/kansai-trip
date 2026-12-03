@@ -1,0 +1,3339 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="keynote">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Kansai 26–27｜關西冬日紀行</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+TC:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['-apple-system', 'BlinkMacSystemFont', '"SF Pro Display"', '"SF Pro Text"', '"PingFang TC"', '"Noto Sans TC"', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            appleBlue: '#0071e3',
+            appleBlueHover: '#0077ed',
+          },
+          borderRadius: {
+            bento: '28px',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================
+       Apple.com Keynote Pro Design Tokens & Theme Engine
+       ========================================================== */
+    :root {
+      --ease-apple: cubic-bezier(0.16, 1, 0.3, 1);
+      --nav-bg: rgba(14, 14, 16, 0.78);
+      --nav-border: rgba(255, 255, 255, 0.11);
+
+      /* Studio Light Alternating Sections */
+      --light-sec-bg: #f5f5f7;
+      --light-card-bg: #ffffff;
+      --light-card-border: rgba(0, 0, 0, 0.06);
+      --light-text-primary: #1d1d1f;
+      --light-text-secondary: #6e6e73;
+      --light-pill-bg: rgba(0, 0, 0, 0.05);
+      --light-divider: rgba(0, 0, 0, 0.08);
+
+      /* Pure Studio White Section */
+      --white-sec-bg: #ffffff;
+
+      /* Titanium Dark Sections */
+      --dark-sec-bg: #000000;
+      --dark-sec-alt: #111113;
+      --dark-card-bg: #161618;
+      --dark-card-border: rgba(255, 255, 255, 0.10);
+      --dark-text-primary: #f5f5f7;
+      --dark-text-secondary: #a1a1a6;
+    }
+
+    /* Full Titanium Dark Mode Override */
+    html[data-theme="dark"] {
+      --nav-bg: rgba(10, 10, 12, 0.90);
+      --light-sec-bg: #111113;
+      --light-card-bg: #18181b;
+      --light-card-border: rgba(255, 255, 255, 0.09);
+      --light-text-primary: #f5f5f7;
+      --light-text-secondary: #a1a1a6;
+      --light-pill-bg: rgba(255, 255, 255, 0.08);
+      --light-divider: rgba(255, 255, 255, 0.09);
+      --white-sec-bg: #000000;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #000000;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "PingFang TC", "Noto Sans TC", Inter, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      background-color: var(--dark-sec-bg);
+      color: var(--dark-text-primary);
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    /* Frosted Glass Sticky Navigation */
+    .apple-nav {
+      background: var(--nav-bg);
+      backdrop-filter: saturate(180%) blur(22px);
+      -webkit-backdrop-filter: saturate(180%) blur(22px);
+      border-bottom: 1px solid var(--nav-border);
+      padding-top: env(safe-area-inset-top);
+    }
+
+    /* Theme-Aware Sections & Cards */
+    .sec-studio-light {
+      background-color: var(--light-sec-bg);
+      color: var(--light-text-primary);
+      transition: background-color 0.45s var(--ease-apple), color 0.45s var(--ease-apple);
+    }
+    .sec-studio-white {
+      background-color: var(--white-sec-bg);
+      color: var(--light-text-primary);
+      transition: background-color 0.45s var(--ease-apple), color 0.45s var(--ease-apple);
+    }
+    .sec-titanium-dark {
+      background-color: var(--dark-sec-bg);
+      color: var(--dark-text-primary);
+    }
+    .sec-titanium-alt {
+      background-color: var(--dark-sec-alt);
+      color: var(--dark-text-primary);
+    }
+
+    .card-light {
+      background-color: var(--light-card-bg);
+      border: 1px solid var(--light-card-border);
+      color: var(--light-text-primary);
+      transition: transform 0.5s var(--ease-apple), box-shadow 0.5s var(--ease-apple), background-color 0.4s ease, border-color 0.4s ease;
+    }
+    .card-light:hover {
+      box-shadow: 0 24px 48px -18px rgba(0, 0, 0, 0.14);
+    }
+
+    .card-dark {
+      background-color: var(--dark-card-bg);
+      border: 1px solid var(--dark-card-border);
+      color: var(--dark-text-primary);
+      transition: transform 0.5s var(--ease-apple), border-color 0.4s ease, box-shadow 0.5s var(--ease-apple);
+    }
+    .card-dark:hover {
+      border-color: rgba(255, 255, 255, 0.22);
+      box-shadow: 0 28px 60px -20px rgba(0, 0, 0, 0.85);
+    }
+
+    .text-sec-muted { color: var(--light-text-secondary); }
+    .bg-pill-subtle { background-color: var(--light-pill-bg); }
+    .border-subtle { border-color: var(--light-divider); }
+
+    /* Apple Titanium Gold Gradient Text */
+    .text-titanium-gold {
+      background: linear-gradient(120deg, #ffffff 0%, #ede6db 30%, #dfbc83 68%, #fae8c8 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Scroll Reveal Motion */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px) scale(0.985);
+      transition: opacity 0.85s var(--ease-apple), transform 0.85s var(--ease-apple);
+      will-change: opacity, transform;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+
+    /* Frosted Control Bar */
+    .frosted-bar {
+      background: rgba(245, 245, 247, 0.88);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+    }
+    html[data-theme="dark"] .frosted-bar {
+      background: rgba(24, 24, 27, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    /* Hide Scrollbars Cleanly */
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Apple Activity Ring */
+    .ring-progress {
+      transition: stroke-dashoffset 0.7s var(--ease-apple);
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      backdrop-filter: blur(18px) saturate(160%);
+      -webkit-backdrop-filter: blur(18px) saturate(160%);
+    }
+    @keyframes modalSpring {
+      from { opacity: 0; transform: translateY(24px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .modal-animate {
+      animation: modalSpring 0.4s var(--ease-apple) forwards;
+    }
+
+    /* Hero Winter Ambient Layers */
+    .hero-canvas {
+      background:
+        radial-gradient(ellipse 80% 55% at 50% 15%, rgba(217, 173, 108, 0.22) 0%, transparent 65%),
+        radial-gradient(ellipse 65% 50% at 85% 80%, rgba(168, 48, 76, 0.22) 0%, transparent 65%),
+        radial-gradient(ellipse 60% 50% at 15% 75%, rgba(30, 80, 145, 0.22) 0%, transparent 65%),
+        linear-gradient(180deg, #06070b 0%, #101118 52%, #000000 100%);
+    }
+
+    /* Bespoke Japanese Atmospheric Card Palettes (Zero Broken External URLs) */
+    .art-osaka  { background: radial-gradient(circle at 80% 20%, #2a5298 0%, #141c33 58%, #090b12 100%); }
+    .art-neon   { background: radial-gradient(circle at 25% 25%, #8b2650 0%, #241432 55%, #0c0a14 100%); }
+    .art-kimono { background: radial-gradient(circle at 75% 25%, #9d2c4f 0%, #3a1226 58%, #11080f 100%); }
+    .art-castle { background: radial-gradient(circle at 50% 18%, #47607b 0%, #1d293a 58%, #0b1018 100%); }
+    .art-sky    { background: radial-gradient(circle at 30% 20%, #1b5c8a 0%, #12213d 58%, #070c17 100%); }
+    .art-gundam { background: radial-gradient(circle at 75% 20%, #1e429f 0%, #191d36 55%, #0a0c16 100%); }
+    .art-kyoto  { background: radial-gradient(circle at 22% 22%, #922c38 0%, #2e111a 58%, #0d080b 100%); }
+    .art-uji    { background: radial-gradient(circle at 25% 25%, #2b6440 0%, #122c1d 58%, #07120b 100%); }
+    .art-kobe   { background: radial-gradient(circle at 75% 25%, #1c5875 0%, #0f2238 58%, #070e18 100%); }
+    .art-himeji { background: radial-gradient(circle at 50% 20%, #5c6f88 0%, #222b38 58%, #0e1218 100%); }
+    .art-onsen  { background: radial-gradient(circle at 35% 30%, #735037 0%, #2b1d14 58%, #100b08 100%); }
+    .art-flight { background: radial-gradient(circle at 50% 20%, #5b2f7c 0%, #1e1330 58%, #0a0712 100%); }
+
+    /* Culinary Dish Palettes */
+    .dish-wagyu    { background: radial-gradient(circle at 25% 25%, #99331d 0%, #36120c 60%, #120706 100%); }
+    .dish-suki     { background: radial-gradient(circle at 75% 25%, #8c481c 0%, #361c0c 60%, #120a05 100%); }
+    .dish-seafood  { background: radial-gradient(circle at 25% 25%, #165f7a 0%, #0c293a 60%, #06121a 100%); }
+    .dish-ramen    { background: radial-gradient(circle at 75% 25%, #945d19 0%, #38230b 60%, #140d05 100%); }
+    .dish-matcha   { background: radial-gradient(circle at 25% 25%, #2c6e42 0%, #12301d 60%, #07140b 100%); }
+    .dish-crab     { background: radial-gradient(circle at 75% 25%, #a8332c 0%, #3f1312 60%, #140707 100%); }
+    .dish-katsu    { background: radial-gradient(circle at 30% 25%, #9c621c 0%, #3d250a 60%, #140d04 100%); }
+    .dish-western  { background: radial-gradient(circle at 70% 25%, #6b3b2a 0%, #2a1712 60%, #100907 100%); }
+
+    /* Range Slider Apple Styling */
+    input[type="range"].apple-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(128, 128, 138, 0.25);
+      outline: none;
+    }
+    input[type="range"].apple-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #0071e3;
+      border: 3px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(0, 113, 227, 0.45);
+      cursor: pointer;
+    }
+
+    /* ==========================================================
+       V2 POWER UPGRADE LAYER — Aurora, Snow, Spotlight, Glow
+       ========================================================== */
+    /* Scroll progress bar */
+    #scroll-progress {
+      position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+      z-index: 120; pointer-events: none;
+      background: linear-gradient(90deg, #fbbf24, #f472b6, #60a5fa, #34d399);
+      box-shadow: 0 0 12px rgba(244, 114, 182, 0.7);
+      transition: width 0.1s linear;
+    }
+
+    /* Aurora blobs in hero */
+    .aurora-blob {
+      position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.55;
+      mix-blend-mode: screen; will-change: transform;
+    }
+    .aurora-1 { width: 520px; height: 520px; left: -120px; top: 8%;  background: #1e4fd8; animation: auroraA 18s ease-in-out infinite alternate; }
+    .aurora-2 { width: 460px; height: 460px; right: -100px; top: 18%; background: #be185d; animation: auroraB 22s ease-in-out infinite alternate; }
+    .aurora-3 { width: 420px; height: 420px; left: 35%; bottom: -120px; background: #d97706; opacity: 0.35; animation: auroraC 26s ease-in-out infinite alternate; }
+    @keyframes auroraA { to { transform: translate(180px, 90px) scale(1.15); } }
+    @keyframes auroraB { to { transform: translate(-160px, 120px) scale(0.9); } }
+    @keyframes auroraC { to { transform: translate(-120px, -80px) scale(1.2); } }
+    #snow-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+
+    /* Shimmering hero headline */
+    .hero-shimmer {
+      background: linear-gradient(100deg, #ffffff 0%, #ffffff 35%, #fde68a 45%, #f9a8d4 52%, #ffffff 62%, #ffffff 100%);
+      background-size: 250% 100%;
+      -webkit-background-clip: text; background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmer 6s ease-in-out infinite;
+      filter: drop-shadow(0 8px 40px rgba(251, 191, 36, 0.18));
+    }
+    @keyframes shimmer { 0% { background-position: 100% 0; } 60%, 100% { background-position: -50% 0; } }
+
+    /* Hero stat chips */
+    .stat-chip {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* Mouse-follow spotlight on every card */
+    .card-light, .card-dark { position: relative; isolation: isolate; }
+    .card-light::after, .card-dark::after {
+      content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+      opacity: 0; transition: opacity 0.35s ease; z-index: 0;
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(96, 165, 250, 0.13), transparent 45%);
+    }
+    .card-dark::after { background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(251, 191, 36, 0.12), transparent 45%); }
+    .card-light:hover::after, .card-dark:hover::after { opacity: 1; }
+    .card-light:not(.no-lift):hover, .card-dark:hover { transform: translateY(-4px); }
+
+    /* Animated conic glow border for hero-tier cards */
+    .glow-border { position: relative; }
+    .glow-border::before {
+      content: ''; position: absolute; inset: 0; border-radius: inherit; z-index: 2; pointer-events: none;
+      padding: 1.5px;
+      background: conic-gradient(from var(--ang, 0deg), #fbbf24, #f472b6, #60a5fa, #34d399, #fbbf24);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+      animation: spinAng 6s linear infinite; opacity: 0.9;
+    }
+    @property --ang { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
+    @keyframes spinAng { to { --ang: 360deg; } }
+
+    /* Countdown tick */
+    @keyframes tick { 0% { transform: translateY(-6px); opacity: 0.4; } 100% { transform: translateY(0); opacity: 1; } }
+    .tick { animation: tick 0.35s var(--ease-apple); }
+
+    /* Weather cards */
+    .wx-card {
+      background: linear-gradient(160deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.12);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    }
+
+    /* Today highlight in itinerary */
+    .today-ring { box-shadow: 0 0 0 3px #fbbf24, 0 24px 60px -12px rgba(251, 191, 36, 0.45) !important; }
+
+    /* Active nav link */
+    .nav-link.active { color: #ffffff; position: relative; }
+    .nav-link.active::after {
+      content: ''; position: absolute; left: 0; right: 0; bottom: -6px; height: 2px; border-radius: 2px;
+      background: linear-gradient(90deg, #fbbf24, #f472b6);
+    }
+
+    /* Floating action dock */
+    #fab-dock { transition: opacity 0.4s var(--ease-apple), transform 0.4s var(--ease-apple); }
+    #fab-dock.hidden-dock { opacity: 0; transform: translateY(20px); pointer-events: none; }
+    .fab-btn {
+      background: rgba(22,22,24,0.85); border: 1px solid rgba(255,255,255,0.15);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .aurora-blob, .hero-shimmer, .glow-border::before { animation: none !important; }
+      #snow-canvas { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="scroll-progress"></div>
+
+  <!-- ==========================================================
+       GLOBAL APPLE TOAST NOTIFICATION
+       ========================================================== -->
+  <div id="apple-toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[110] pointer-events-none opacity-0 translate-y-4 transition-all duration-300 max-w-[92vw]">
+    <div class="flex items-center gap-2.5 bg-[#1d1d1f]/95 text-white border border-white/15 backdrop-blur-xl px-5 py-3 rounded-full shadow-2xl text-xs sm:text-sm font-medium">
+      <span class="w-5 h-5 rounded-full bg-emerald-500/25 text-emerald-400 flex items-center justify-center text-xs shrink-0">✓</span>
+      <span id="apple-toast-msg" class="truncate">已複製到剪貼簿</span>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       1. STICKY FROSTED-GLASS NAVBAR
+       ========================================================== -->
+  <nav class="apple-nav fixed top-0 inset-x-0 z-50">
+    <div class="max-w-6xl mx-auto h-14 sm:h-16 px-4 sm:px-6 flex items-center justify-between gap-2">
+      <!-- Brand -->
+      <a href="#hero" class="flex items-center gap-2 text-white font-semibold tracking-tight text-sm sm:text-base shrink-0">
+        <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-tr from-amber-300 to-rose-400 shadow-[0_0_12px_rgba(251,191,36,0.85)]"></span>
+        <span>Kansai 26–27</span>
+      </a>
+
+      <!-- Desktop Anchor Links -->
+      <div class="hidden lg:flex items-center gap-6 text-xs font-medium text-neutral-300">
+        <a href="#bento" class="nav-link hover:text-white transition-colors">總覽</a>
+        <a href="#weather" class="nav-link hover:text-white transition-colors">天氣</a>
+        <a href="#fx-engine" class="nav-link hover:text-white transition-colors">匯率回贈</a>
+        <a href="#pass-simulator" class="nav-link hover:text-white transition-colors">樂享模擬器</a>
+        <a href="#itinerary" class="nav-link hover:text-white transition-colors">12日行程</a>
+        <a href="#gourmet" class="nav-link hover:text-white transition-colors">15間美食</a>
+        <a href="#toolbox" class="nav-link hover:text-white transition-colors">工具箱</a>
+      </div>
+
+      <!-- Right Controls: Countdown + Taxi Quick Button + Theme Toggle -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <div id="nav-countdown" class="hidden md:inline-flex items-center gap-1.5 text-[11px] font-medium text-amber-200 bg-white/10 border border-white/10 px-3 py-1.5 rounded-full">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span>計算起飛倒數…</span>
+        </div>
+
+        <button onclick="openTaxiModal('osaka')" class="inline-flex items-center gap-1 text-[11px] sm:text-xs font-semibold text-white bg-appleBlue hover:bg-appleBlueHover px-3 py-1.5 rounded-full transition active:scale-95 shadow-md shadow-blue-500/30">
+          <span>🚕</span>
+          <span>司機大字卡</span>
+        </button>
+
+        <button id="theme-toggle" onclick="toggleTheme()" aria-label="切換深淺模式" class="inline-flex items-center gap-1 text-xs font-medium text-white bg-white/10 hover:bg-white/20 border border-white/15 px-2.5 sm:px-3 py-1.5 rounded-full transition active:scale-95">
+          <span id="theme-icon">🌙</span>
+          <span id="theme-label" class="hidden sm:inline">深鈦</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Horizontal Anchor Bar -->
+    <div class="lg:hidden border-t border-white/10 px-4 py-2 flex items-center justify-between gap-4 overflow-x-auto hide-scrollbar text-[11px] font-medium text-neutral-300">
+      <a href="#bento" class="shrink-0 hover:text-white">總覽</a>
+      <a href="#weather" class="shrink-0 hover:text-white">天氣</a>
+      <a href="#fx-engine" class="shrink-0 hover:text-white">匯率回贈</a>
+      <a href="#pass-simulator" class="shrink-0 hover:text-white">樂享模擬器</a>
+      <a href="#itinerary" class="shrink-0 hover:text-white">12日行程</a>
+      <a href="#gourmet" class="shrink-0 hover:text-white">15間美食</a>
+      <a href="#toolbox" class="shrink-0 hover:text-white">工具箱</a>
+    </div>
+  </nav>
+
+  <!-- ==========================================================
+       1B. APPLE KEYNOTE HERO SECTION (PURE VECTOR + CSS GRADIENT)
+       ========================================================== -->
+  <header id="hero" class="hero-canvas relative min-h-[94vh] flex items-center justify-center overflow-hidden pt-28 pb-16 px-4 sm:px-6">
+    <!-- Subtle Japanese Winter Geometric & Torii Vector Layer -->
+    <div id="hero-art-layer" class="absolute inset-0 pointer-events-none overflow-hidden will-change-transform">
+      <!-- V2 Aurora + Live Snow -->
+      <div class="aurora-blob aurora-1"></div>
+      <div class="aurora-blob aurora-2"></div>
+      <div class="aurora-blob aurora-3"></div>
+      <canvas id="snow-canvas"></canvas>
+      <!-- Subtle Architectural Grid -->
+      <div class="absolute inset-0 opacity-[0.06]" style="background-image: linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px); background-size: 64px 64px;"></div>
+
+      <!-- Winter Moon & Torii Silhouette SVG -->
+      <svg class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[1100px] max-w-none h-[480px] opacity-25" viewBox="0 0 1100 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <radialGradient id="winterMoon" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#f7dfb3" stop-opacity="0.7" />
+            <stop offset="60%" stop-color="#d9b073" stop-opacity="0.18" />
+            <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+          </radialGradient>
+          <linearGradient id="mtGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14" />
+            <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+        <circle cx="550" cy="185" r="155" fill="url(#winterMoon)" />
+        <!-- Layered Kansai Mountains -->
+        <path d="M0 440 Q210 290 420 380 T820 330 T1100 410 L1100 480 L0 480 Z" fill="url(#mtGrad)" />
+        <path d="M0 465 Q300 350 560 410 T1100 375 L1100 480 L0 480 Z" fill="rgba(255,255,255,0.05)" />
+        <!-- Minimalist Kyoto Torii & Pagoda Lines -->
+        <g stroke="#f5deb3" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round">
+          <path d="M472 288 C515 300 585 300 628 288" />
+          <line x1="486" y1="308" x2="614" y2="308" />
+          <line x1="506" y1="295" x2="500" y2="415" />
+          <line x1="594" y1="295" x2="600" y2="415" />
+          <line x1="550" y1="294" x2="550" y2="308" />
+        </g>
+        <!-- Snow Particles -->
+        <g fill="#ffffff" fill-opacity="0.45">
+          <circle cx="190" cy="110" r="2" /><circle cx="320" cy="70" r="1.5" /><circle cx="770" cy="95" r="2.2" />
+          <circle cx="880" cy="150" r="1.6" /><circle cx="420" cy="160" r="1.8" /><circle cx="680" cy="190" r="1.5" />
+          <circle cx="260" cy="230" r="1.4" /><circle cx="830" cy="245" r="2" /><circle cx="550" cy="65" r="1.8" />
+        </g>
+      </svg>
+      <div class="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-black to-transparent"></div>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="relative z-10 max-w-4xl mx-auto text-center">
+      <div class="reveal inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-xs sm:text-sm font-medium text-neutral-200 mb-6 tracking-wide">
+        <span class="w-1.5 h-1.5 rounded-full bg-amber-300"></span>
+        <span>2026.12.30 01:45 起飛 — 2027.01.10 返港 · 12日11夜</span>
+      </div>
+
+      <h1 class="reveal reveal-delay-1 text-4xl sm:text-7xl md:text-[84px] font-bold tracking-tight leading-[1.06] text-white mb-4">
+        <span class="hero-shimmer">關西冬日紀行。</span>
+      </h1>
+
+      <p class="reveal reveal-delay-2 text-base sm:text-2xl md:text-3xl font-semibold tracking-tight text-titanium-gold max-w-3xl mx-auto leading-snug mb-9">
+        大阪 · 京都 · 宇治 · 神戶 · 姬路｜和牛、古都溫泉與極致精算指南
+      </p>
+
+      <!-- Live Countdown to Dec 30 2026 01:45 HKT -->
+      <div class="reveal reveal-delay-2 glow-border inline-grid grid-cols-4 gap-2 sm:gap-4 p-3 sm:p-4 rounded-[26px] bg-white/[0.07] border border-white/15 backdrop-blur-xl mb-9 shadow-2xl">
+        <div class="px-2.5 sm:px-5 py-1.5">
+          <div id="cd-days" class="text-2xl sm:text-4xl font-bold text-white tabular-nums tracking-tight">--</div>
+          <div class="text-[10px] sm:text-xs text-neutral-400 mt-0.5 tracking-widest">日 DAYS</div>
+        </div>
+        <div class="px-2.5 sm:px-5 py-1.5 border-l border-white/10">
+          <div id="cd-hours" class="text-2xl sm:text-4xl font-bold text-white tabular-nums tracking-tight">--</div>
+          <div class="text-[10px] sm:text-xs text-neutral-400 mt-0.5 tracking-widest">時 HRS</div>
+        </div>
+        <div class="px-2.5 sm:px-5 py-1.5 border-l border-white/10">
+          <div id="cd-mins" class="text-2xl sm:text-4xl font-bold text-white tabular-nums tracking-tight">--</div>
+          <div class="text-[10px] sm:text-xs text-neutral-400 mt-0.5 tracking-widest">分 MIN</div>
+        </div>
+        <div class="px-2.5 sm:px-5 py-1.5 border-l border-white/10">
+          <div id="cd-secs" class="text-2xl sm:text-4xl font-bold text-amber-300 tabular-nums tracking-tight">--</div>
+          <div class="text-[10px] sm:text-xs text-neutral-400 mt-0.5 tracking-widest">秒 SEC</div>
+        </div>
+      </div>
+
+      <!-- Hero Dual CTAs -->
+      <div class="reveal reveal-delay-3 flex flex-wrap items-center justify-center gap-3">
+        <a href="#itinerary" class="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-appleBlue hover:bg-appleBlueHover text-white font-medium text-sm sm:text-base transition-all shadow-[0_12px_32px_rgba(0,113,227,0.45)] active:scale-95">
+          <span>展開 12 日逐小時詳程</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a href="#fx-engine" class="inline-flex items-center justify-center gap-2 px-6 sm:px-7 py-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/20 backdrop-blur-md font-medium text-sm sm:text-base transition-all active:scale-95">
+          <span>💱 匯率退稅與 MMPOWER 精算</span>
+        </a>
+      </div>
+
+      <!-- V2 Hero Stat Chips -->
+      <div class="reveal reveal-delay-3 mt-10 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 max-w-3xl mx-auto">
+        <div class="stat-chip rounded-2xl px-4 py-3 text-left">
+          <div class="text-xl sm:text-2xl font-bold text-white tabular-nums" data-count="12">12</div>
+          <div class="text-[10px] sm:text-[11px] text-neutral-400 tracking-wider">日 11 夜深度遊</div>
+        </div>
+        <div class="stat-chip rounded-2xl px-4 py-3 text-left">
+          <div class="text-xl sm:text-2xl font-bold text-white tabular-nums" data-count="5">5</div>
+          <div class="text-[10px] sm:text-[11px] text-neutral-400 tracking-wider">城市・3 站住宿</div>
+        </div>
+        <div class="stat-chip rounded-2xl px-4 py-3 text-left">
+          <div class="text-xl sm:text-2xl font-bold text-amber-300 tabular-nums" data-count="15">15</div>
+          <div class="text-[10px] sm:text-[11px] text-neutral-400 tracking-wider">間 Tabelog 嚴選</div>
+        </div>
+        <div class="stat-chip rounded-2xl px-4 py-3 text-left">
+          <div class="text-xl sm:text-2xl font-bold text-emerald-300 tabular-nums" data-count="4">4</div>
+          <div class="text-[10px] sm:text-[11px] text-neutral-400 tracking-wider">大確認預訂</div>
+        </div>
+      </div>
+
+      <a href="#weather" class="reveal reveal-delay-3 mt-10 inline-flex flex-col items-center gap-1 text-[11px] text-neutral-500 hover:text-white transition" aria-label="向下捲動">
+        <span>向下探索</span>
+        <span class="animate-bounce text-base">⌄</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- ==========================================================
+       1C. V2 LIVE KANSAI WEATHER + DUAL CLOCK
+       ========================================================== -->
+  <section id="weather" class="sec-titanium-alt py-16 sm:py-20 px-4 sm:px-6 border-t border-white/10 relative overflow-hidden">
+    <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[700px] h-[300px] rounded-full bg-sky-500/10 blur-3xl pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto relative">
+      <div class="reveal flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
+        <div>
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-sky-300 mb-2">Live Kansai Weather</p>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white">即時天氣・著衫指南。</h2>
+          <p class="text-neutral-400 text-sm sm:text-base mt-2">大阪・京都・神戶實時氣溫與 3 日預報，自動建議著幾多層。</p>
+        </div>
+        <div class="flex gap-2.5">
+          <div class="wx-card rounded-2xl px-4 py-2.5 text-center">
+            <div class="text-[10px] text-neutral-400 tracking-widest">🇭🇰 香港</div>
+            <div id="clock-hk" class="text-lg font-bold text-white tabular-nums">--:--</div>
+          </div>
+          <div class="wx-card rounded-2xl px-4 py-2.5 text-center">
+            <div class="text-[10px] text-neutral-400 tracking-widest">🇯🇵 日本 (+1h)</div>
+            <div id="clock-jp" class="text-lg font-bold text-amber-300 tabular-nums">--:--</div>
+          </div>
+        </div>
+      </div>
+      <div id="weather-grid" class="reveal grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="wx-card rounded-bento p-6 text-neutral-400 text-sm">正在載入即時天氣…</div>
+      </div>
+      <p id="weather-note" class="mt-4 text-[11px] text-neutral-500">資料來源：Open-Meteo（免費・無需登入）</p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       2. BENTO GRID: FLIGHTS, 4 BOOKINGS, 3 STAYS, PASSES & PERKS
+       ========================================================== -->
+  <section id="bento" class="sec-titanium-dark py-20 sm:py-28 px-4 sm:px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-8">
+        <div class="max-w-2xl">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-amber-300 mb-2">Mission Control Bento</p>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white">關鍵預訂與確認碼・一鍵複製。</h2>
+          <p class="text-neutral-400 text-sm sm:text-lg mt-3 leading-relaxed">
+            航班座位、行李寄存 PIN、包廂和牛、和服延泊、三嶋亭付款警示、三站住宿與 3 套樂享通票全部集中，去到現場一撳即用。
+          </p>
+        </div>
+        <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold self-start lg:self-auto">
+          <span>✨</span>
+          <span>全線嚴選大阪在地私房名店・零遊客劏客伏位</span>
+        </div>
+      </div>
+
+      <!-- Interactive 12-Day Route Flow Ribbon -->
+      <div class="reveal mb-6 p-4 sm:p-5 rounded-bento bg-white/[0.04] border border-white/10 overflow-x-auto hide-scrollbar">
+        <div class="flex items-center justify-between min-w-[680px] gap-2 text-xs">
+          <div class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-2xl bg-fuchsia-500/15 border border-fuchsia-400/30 text-white shrink-0">
+            <span class="text-lg">✈️</span>
+            <div>
+              <div class="font-bold">HKG → KIX T2</div>
+              <div class="text-[10px] text-fuchsia-200">12/30 · MM068</div>
+            </div>
+          </div>
+          <span class="text-neutral-500 font-mono">──南海電鐵──▸</span>
+          <button onclick="jumpToRegion('osaka')" class="text-left flex items-center gap-2.5 px-3.5 py-2.5 rounded-2xl bg-blue-500/15 hover:bg-blue-500/25 border border-blue-400/30 text-white transition shrink-0">
+            <span class="text-lg">🏙️</span>
+            <div>
+              <div class="font-bold">大阪高津 (5晚)</div>
+              <div class="text-[10px] text-sky-200">12/30–1/4 · 難波/梅田</div>
+            </div>
+          </button>
+          <span class="text-neutral-500 font-mono">──JR 29m──▸</span>
+          <button onclick="jumpToRegion('kyoto')" class="text-left flex items-center gap-2.5 px-3.5 py-2.5 rounded-2xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-400/30 text-white transition shrink-0">
+            <span class="text-lg">⛩️</span>
+            <div>
+              <div class="font-bold">京都·宇治 (2晚)</div>
+              <div class="text-[10px] text-rose-200">1/5–1/6 · 三嶋亭/溫泉</div>
+            </div>
+          </button>
+          <span class="text-neutral-500 font-mono">──JR 52m──▸</span>
+          <button onclick="jumpToRegion('kobe')" class="text-left flex items-center gap-2.5 px-3.5 py-2.5 rounded-2xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-400/30 text-white transition shrink-0">
+            <span class="text-lg">⚓</span>
+            <div>
+              <div class="font-bold">神戶·姬路·有馬 (3晚)</div>
+              <div class="text-[10px] text-amber-200">1/7–1/10 · 神戶牛/名城</div>
+            </div>
+          </button>
+          <span class="text-neutral-500 font-mono">──高速船30m──▸</span>
+          <div class="flex items-center gap-2.5 px-3.5 py-2.5 rounded-2xl bg-purple-500/15 border border-purple-400/30 text-white shrink-0">
+            <span class="text-lg">🚢</span>
+            <div>
+              <div class="font-bold">KIX T2 → HKG</div>
+              <div class="text-[10px] text-purple-200">1/10 · MM067</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-5">
+
+        <!-- Bento 1 (5 cols): PEACH AVIATION FLIGHTS -->
+        <article class="reveal glow-border md:col-span-5 rounded-bento overflow-hidden relative p-6 sm:p-7 flex flex-col justify-between border border-white/15 bg-gradient-to-br from-[#2a153d] via-[#1c132c] to-[#101015]">
+          <div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-fuchsia-500/20 blur-3xl pointer-events-none"></div>
+          <div class="relative z-10">
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-fuchsia-500/25 text-fuchsia-200 border border-fuchsia-400/35">✈️ Peach Aviation 樂桃航空</span>
+              <button onclick="copyText('2ZPZEY', '已複製 Peach 預訂編號：2ZPZEY')" class="text-xs font-mono font-bold text-white bg-white/10 hover:bg-white/20 px-3 py-1 rounded-full border border-white/15 transition">
+                Ref: 2ZPZEY ⧉
+              </button>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-black/45 border border-white/10 mb-3">
+              <div class="flex items-center justify-between text-[11px] text-fuchsia-300 font-semibold mb-1">
+                <span>去程 · MM068 (紅眼機)</span>
+                <span>2026/12/30 (三)</span>
+              </div>
+              <div class="flex items-center justify-between text-white font-bold text-lg sm:text-xl tracking-tight">
+                <span>01:45 <span class="text-xs font-normal text-neutral-400">HKG T1</span></span>
+                <span class="text-fuchsia-400 text-sm">──✈──</span>
+                <span>06:10 <span class="text-xs font-normal text-neutral-400">KIX T2</span></span>
+              </div>
+              <div class="mt-2 pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-1 text-[11px] text-neutral-300">
+                <span>座位：<strong class="text-white">5E · 5F</strong></span>
+                <span class="text-emerald-300">各含託運行李</span>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-2xl bg-black/45 border border-white/10">
+              <div class="flex items-center justify-between text-[11px] text-sky-300 font-semibold mb-1">
+                <span>回程 · MM067</span>
+                <span>2027/01/10 (日)</span>
+              </div>
+              <div class="flex items-center justify-between text-white font-bold text-lg sm:text-xl tracking-tight">
+                <span>21:05 <span class="text-xs font-normal text-neutral-400">KIX T2</span></span>
+                <span class="text-sky-400 text-sm">──✈──</span>
+                <span>00:45+1 <span class="text-xs font-normal text-neutral-400">HKG T1</span></span>
+              </div>
+              <div class="mt-2 pt-2 border-t border-white/10 flex flex-wrap items-center justify-between gap-1 text-[11px] text-neutral-300">
+                <span>神戶高速船 30 分鐘直駁 KIX</span>
+                <span class="text-emerald-300">T2 辦理登機</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="relative z-10 mt-4 text-[11px] text-neutral-400 flex items-center justify-between gap-2">
+            <span>⚠️ KIX T2 需搭免費接駁車往返 T1 車站</span>
+            <button onclick="copyText('Peach 預訂編號: 2ZPZEY｜MM068 12/30 01:45 HKG->KIX (座位 5E/5F)｜MM067 1/10 KIX->HKG', '已複製完整航班資料')" class="text-fuchsia-300 hover:text-white font-semibold shrink-0">複製全部</button>
+          </div>
+        </article>
+
+        <!-- Bento 2 (7 cols): 4 CONFIRMED / PENDING BOOKINGS -->
+        <article class="reveal reveal-delay-1 md:col-span-7 card-dark rounded-bento p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-widest text-amber-300">Key Reservations</p>
+                <h3 class="text-2xl font-bold text-white tracking-tight mt-0.5">4 大現場預約與重點提醒</h3>
+              </div>
+              <span class="text-[11px] text-neutral-400">點擊代碼即時複製</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <!-- Mishimatei (Amber Alert Highlight) -->
+              <div class="p-4 rounded-2xl bg-amber-500/15 border border-amber-400/50 flex flex-col justify-between shadow-[0_0_24px_rgba(245,158,11,0.12)]">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-1.5 mb-2">
+                    <span class="inline-flex items-center gap-1.5 text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-400 text-black">
+                      <span class="w-1.5 h-1.5 rounded-full bg-black animate-ping"></span>
+                      待收 Gmail 付款連結
+                    </span>
+                    <button onclick="copyText('637718', '已複製三嶋亭 ID：637718')" class="text-[11px] font-mono font-bold text-amber-200 hover:underline">ID: 637718 ⧉</button>
+                  </div>
+                  <h4 class="font-bold text-base text-white">三嶋亭 本店（京都寺町通）</h4>
+                  <p class="text-xs text-amber-200 font-semibold mt-0.5">1/5 (二) 13:00｜壽喜燒午餐 ¥9,922×2 = ¥19,844</p>
+                  <div class="mt-2 px-2.5 py-1.5 rounded-xl bg-black/45 border border-amber-400/30 text-[11px] text-amber-100 font-semibold">
+                    ⏰ 當日 10:30 準時由大阪出發，先往酒店放行李再赴約！
+                  </div>
+                </div>
+                <div class="mt-3 pt-2 border-t border-amber-400/20 flex items-center justify-between text-[11px]">
+                  <button onclick="openTaxiModal('mishimatei')" class="text-amber-300 hover:text-white font-semibold">🚕 司機大字卡</button>
+                  <button onclick="copyText('三嶋亭 本店｜1/5 13:00｜ID: 637718｜¥9,922×2=¥19,844', '已複製三嶋亭預訂備忘')" class="text-neutral-300 hover:text-white">複製備忘</button>
+                </div>
+              </div>
+
+              <!-- Kisshan -->
+              <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">✓ 已確認・獨立包廂</span>
+                    <button onclick="copyText('SEA283859', '已複製きっしゃん編號：SEA283859')" class="text-[11px] font-mono font-bold text-emerald-300 hover:underline">SEA283859 ⧉</button>
+                  </div>
+                  <h4 class="font-bold text-base text-white">肉處 きっしゃん 難波店</h4>
+                  <p class="text-xs text-neutral-300 font-semibold mt-0.5">12/30 (三) 19:00｜獨立包廂和牛燒肉</p>
+                  <p class="text-[11px] text-neutral-400 mt-1.5 leading-relaxed">
+                    難波高島屋 Namba Dining Maison 8F。抵埗首晚歎佐賀／松阪頂級和牛，高私隱度二人世界。
+                  </p>
+                </div>
+                <div class="mt-3 pt-2 border-t border-white/10 flex items-center justify-between text-[11px]">
+                  <button onclick="openTaxiModal('kisshan')" class="text-sky-400 hover:text-white font-semibold">🚕 司機大字卡</button>
+                  <button onclick="copyText('肉處 きっしゃん 難波店｜12/30 19:00｜ID: SEA283859', '已複製きっしゃん資料')" class="text-neutral-400 hover:text-white">複製詳情</button>
+                </div>
+              </div>
+
+              <!-- VASARA Kimono -->
+              <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">✓ 已確認・延泊方案</span>
+                    <button onclick="copyText('625980', '已複製 VASARA ID：625980')" class="text-[11px] font-mono font-bold text-pink-300 hover:underline">ID: 625980 ⧉</button>
+                  </div>
+                  <h4 class="font-bold text-base text-white">VASARA 和服體驗（大阪難波）</h4>
+                  <p class="text-xs text-pink-200/90 font-semibold mt-0.5">1/1 (五) 13:00｜翌日歸還延泊</p>
+                  <p class="text-[11px] text-neutral-400 mt-1.5 leading-relaxed">
+                    元旦著靚和服影法善寺橫丁與大阪城公園，翌日 1/2 輕鬆歸還唔使趕！<strong class="text-rose-300">緊記帶護照正本。</strong>
+                  </p>
+                </div>
+                <div class="mt-3 pt-2 border-t border-white/10 flex items-center justify-between text-[11px]">
+                  <span class="text-neutral-400">1/2 朝早歸還</span>
+                  <button onclick="copyText('VASARA Kimono｜1/1 13:00 延泊方案｜ID: 625980', '已複製 VASARA 預約資料')" class="text-pink-300 hover:text-white font-semibold">複製詳情</button>
+                </div>
+              </div>
+
+              <!-- Bounce Luggage -->
+              <div class="p-4 rounded-2xl bg-white/[0.04] border border-white/10 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">✓ 已確認・行李寄存</span>
+                    <button onclick="copyText('192568', '已複製 Bounce PIN：192 568')" class="text-[11px] font-mono font-bold text-sky-300 hover:underline">PIN: 192 568 ⧉</button>
+                  </div>
+                  <h4 class="font-bold text-base text-white">Bounce 行李寄存（近高津）</h4>
+                  <p class="text-xs text-sky-200/90 font-semibold mt-0.5">12/30 (三) 09:30｜紅眼機解放雙手</p>
+                  <p class="text-[11px] text-neutral-400 mt-1.5 leading-relaxed">
+                    落機搭南海電鐵抵市區後即放低大喼，輕裝去千日前食肉吸早午餐、行難波，15:00 領喼入住高津民宿。
+                  </p>
+                </div>
+                <div class="mt-3 pt-2 border-t border-white/10 flex items-center justify-between text-[11px]">
+                  <span class="text-neutral-400">記得 18:00 前領取</span>
+                  <button onclick="copyText('Bounce 行李寄存｜12/30 09:30｜PIN: 192 568', '已複製 Bounce 寄存資料')" class="text-sky-300 hover:text-white font-semibold">複製 PIN</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Bento 3 (7 cols): 3 STAYS INTERACTIVE SWITCHER -->
+        <article class="reveal md:col-span-7 card-dark rounded-bento p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-widest text-sky-400">3 Curated Stays</p>
+                <h3 class="text-2xl font-bold text-white tracking-tight mt-0.5">三站住宿與司機大字卡</h3>
+              </div>
+
+              <div class="inline-flex p-1 rounded-full bg-white/10 border border-white/10 text-xs font-medium" role="tablist">
+                <button onclick="switchHotelTab('osaka')" id="htab-osaka" class="hotel-tab px-3 sm:px-3.5 py-1.5 rounded-full bg-white text-black font-semibold transition">大阪高津</button>
+                <button onclick="switchHotelTab('kyoto')" id="htab-kyoto" class="hotel-tab px-3 sm:px-3.5 py-1.5 rounded-full text-neutral-300 hover:text-white transition">御宿野乃</button>
+                <button onclick="switchHotelTab('kobe')" id="htab-kobe" class="hotel-tab px-3 sm:px-3.5 py-1.5 rounded-full text-neutral-300 hover:text-white transition">神戶蒙特利</button>
+              </div>
+            </div>
+
+            <div id="hotel-panel" class="rounded-2xl bg-white/[0.04] border border-white/10 p-5 transition-all">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[11px] text-neutral-400">
+            <span>內置 6 大地點日文全螢幕大字卡（住宿＋名店＋姬路城）</span>
+            <button onclick="openTaxiModal('osaka')" class="text-sky-400 hover:text-white font-semibold">開啟司機大字卡 →</button>
+          </div>
+        </article>
+
+        <!-- Bento 4 (5 cols): 3× PASSES & CARD PERKS -->
+        <article class="reveal reveal-delay-1 md:col-span-5 rounded-bento overflow-hidden relative p-6 sm:p-7 flex flex-col justify-between border border-white/15 bg-gradient-to-br from-[#1d2b53] via-[#2b1f4e] to-[#4a1936]">
+          <div class="absolute -right-10 -top-10 w-44 h-44 rounded-full bg-rose-500/25 blur-3xl pointer-events-none"></div>
+          <div class="relative z-10">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-3 py-1 rounded-full text-xs font-bold bg-white/15 text-white border border-white/20">🔥 5折入手 × 3套</span>
+              <span class="text-xs font-mono text-pink-200">有效至 2027-08-28</span>
+            </div>
+            <h3 class="text-2xl font-bold text-white tracking-tight">關西樂享週遊券 & 優惠</h3>
+
+            <div class="mt-3 grid grid-cols-1 gap-2 text-[11px] font-mono">
+              <button onclick="copyText('1359050152125904', '已複製 Trip.com 訂單：1359050152125904')" class="flex items-center justify-between bg-black/40 hover:bg-black/60 px-3 py-2 rounded-xl border border-white/10 text-white transition">
+                <span class="text-neutral-300">Trip.com 訂單</span>
+                <span class="font-bold">1359050152125904 ⧉</span>
+              </button>
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="copyText('6883', '已複製樂享 Pass PIN：6883')" class="flex items-center justify-between bg-black/40 hover:bg-black/60 px-3 py-2 rounded-xl border border-white/10 text-white transition">
+                  <span class="text-neutral-300">PIN</span>
+                  <span class="font-bold text-amber-300">6883 ⧉</span>
+                </button>
+                <button onclick="copyText('vpexreesgk', '已複製 Trip.com 滿$300優惠碼：vpexreesgk')" class="flex items-center justify-between bg-black/40 hover:bg-black/60 px-3 py-2 rounded-xl border border-white/10 text-white transition">
+                  <span class="text-neutral-300">滿$300碼</span>
+                  <span class="font-bold text-emerald-300">vpexreesgk ⧉</span>
+                </button>
+              </div>
+              <button onclick="copyText('F6980052261260256', '已複製 Pass 票號：F6980052261260256')" class="flex items-center justify-between bg-black/40 hover:bg-black/60 px-3 py-2 rounded-xl border border-white/10 text-white transition">
+                <span class="text-neutral-300">Ticket No.</span>
+                <span class="font-bold truncate ml-2">F6980052261260256 ⧉</span>
+              </button>
+            </div>
+
+            <div class="mt-3 p-3 rounded-2xl bg-black/35 border border-white/15 text-xs text-white/90 leading-relaxed">
+              💳 <strong class="text-amber-300">恒生 MMPOWER Mastercard：</strong>外幣海外 6% +FUN Dollars（淨賺 4.05%）、網購 5%、免費禮賓部代訂日本名店。
+            </div>
+          </div>
+
+          <div class="relative z-10 mt-4 flex items-center justify-between">
+            <a href="#pass-simulator" class="px-4 py-2 rounded-full bg-white text-black hover:bg-neutral-200 text-xs font-bold transition">開啟三套打法模擬器 →</a>
+            <button onclick="openModal('concierge-modal')" class="text-xs font-semibold text-amber-200 hover:text-white underline decoration-amber-300/60">禮賓部教學</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       3. LIVE FX ENGINE + 10% TAX-FREE + MMPOWER NET REBATE
+       ========================================================== -->
+  <section id="fx-engine" class="sec-studio-light py-20 sm:py-28 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div class="max-w-2xl">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-appleBlue mb-2">Live Currency & Rebate Engine</p>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">實時匯率・退稅與 MMPOWER 精算。</h2>
+          <p class="text-sec-muted text-sm sm:text-lg mt-3 leading-relaxed">
+            自動抓取即時 JPY→HKD 匯率，支援手動微調、一鍵開關 10% 免稅，並即時同步更新下方 15 間美食庫全數港幣折算價。
+          </p>
+        </div>
+
+        <!-- Live Rate Status Pill -->
+        <div id="fx-status-pill" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-pill-subtle border border-subtle text-xs font-semibold self-start lg:self-auto">
+          <span id="fx-status-dot" class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+          <span id="fx-status-text">正在連線同步即時匯率…</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Input Console (5 cols) -->
+        <div class="reveal lg:col-span-5 card-light rounded-bento p-6 sm:p-7 flex flex-col justify-between space-y-6">
+          <div>
+            <!-- JPY Input -->
+            <div class="rounded-2xl bg-pill-subtle p-4 border border-subtle">
+              <div class="flex items-center justify-between text-xs font-semibold text-sec-muted mb-1.5">
+                <label for="fx-jpy-input">輸入消費金額（含稅日圓 JPY）</label>
+                <span class="font-mono text-appleBlue">¥ JPY</span>
+              </div>
+              <input id="fx-jpy-input" type="number" min="0" step="100" value="19844" oninput="recalcFX()" class="w-full bg-transparent text-3xl sm:text-4xl font-bold tabular-nums tracking-tight focus:outline-none" />
+            </div>
+
+            <!-- Preset Chips -->
+            <div class="flex flex-wrap gap-2 mt-3.5">
+              <button onclick="setFxPreset(1500)" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-pill-subtle hover:bg-appleBlue hover:text-white transition">¥1,500</button>
+              <button onclick="setFxPreset(5500)" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-pill-subtle hover:bg-appleBlue hover:text-white transition">¥5,500 免稅門檻</button>
+              <button onclick="setFxPreset(9922)" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-pill-subtle hover:bg-appleBlue hover:text-white transition">¥9,922 三嶋亭</button>
+              <button onclick="setFxPreset(19844)" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-pill-subtle hover:bg-appleBlue hover:text-white transition">¥19,844 雙人</button>
+              <button onclick="setFxPreset(50000)" class="px-3 py-1.5 rounded-full text-xs font-semibold bg-pill-subtle hover:bg-appleBlue hover:text-white transition">¥50,000 血拼</button>
+            </div>
+
+            <!-- Tax-Free 10% Toggle Switch -->
+            <div class="mt-5 p-4 rounded-2xl bg-pill-subtle border border-subtle">
+              <div class="flex items-center justify-between gap-3">
+                <div>
+                  <div class="text-sm font-bold flex items-center gap-2">
+                    <span>🛍️ Tax-Free 免稅 10%</span>
+                    <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-appleBlue/15 text-appleBlue">JPY ÷ 1.1</span>
+                  </div>
+                  <p class="text-[11px] text-sec-muted mt-0.5">日本購物滿 ¥5,500（含稅）即可現場退稅</p>
+                </div>
+                <button id="taxfree-toggle" type="button" role="switch" aria-checked="false" onclick="toggleTaxFree()" class="relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full bg-neutral-400/50 transition-colors duration-300 focus:outline-none">
+                  <span id="taxfree-knob" class="pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow-md ring-0 transition duration-300 translate-x-0.5 translate-y-0.5"></span>
+                </button>
+              </div>
+              <div id="taxfree-warning" class="hidden mt-3 px-3 py-2 rounded-xl bg-amber-500/15 border border-amber-500/30 text-[11px] font-semibold text-amber-600 dark:text-amber-300">
+                ⚠️ 未達日本 ¥5,500（含稅）免稅門檻！建議再湊單 ¥<span id="taxfree-shortfall">0</span> 即可扣減 10% 消費稅。
+              </div>
+              <div id="taxfree-applied" class="hidden mt-3 px-3 py-2 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-[11px] font-semibold text-emerald-600 dark:text-emerald-300">
+                ✓ 已套用免稅計價：結帳實付 <strong>¥<span id="taxfree-jpy-net">0</span></strong>（即慳 ¥<span id="taxfree-jpy-saved">0</span>）
+              </div>
+            </div>
+          </div>
+
+          <!-- Rate Slider + Manual Input -->
+          <div class="pt-4 border-t border-subtle">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-semibold text-sec-muted">1 JPY = HKD（手動微調即時同步全頁）</span>
+              <div class="flex items-center gap-1.5 bg-pill-subtle px-2.5 py-1 rounded-xl border border-subtle">
+                <span class="text-[11px] text-sec-muted">HK$</span>
+                <input id="fx-rate-input" type="number" step="0.0005" min="0.040" max="0.070" value="0.0515" oninput="syncRateFromInput()" class="w-16 bg-transparent font-mono font-bold text-xs text-right text-appleBlue focus:outline-none" />
+              </div>
+            </div>
+            <input id="fx-rate-slider" type="range" min="0.0450" max="0.0600" step="0.0001" value="0.0515" oninput="syncRateFromSlider()" class="apple-slider w-full" />
+            <div class="flex justify-between text-[10px] font-mono text-sec-muted mt-1">
+              <span>0.045 (超抵)</span>
+              <span>0.0515 (預設)</span>
+              <span>0.060</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side-by-Side Comparison Cards (7 cols) -->
+        <div class="reveal reveal-delay-1 lg:col-span-7 grid grid-cols-1 sm:grid-cols-3 gap-4">
+
+          <!-- Card 1: Cash / Standard Card -->
+          <div class="card-light rounded-bento p-5 sm:p-6 flex flex-col justify-between">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-full text-[10px] font-bold bg-pill-subtle text-sec-muted mb-3">基準對比</span>
+              <h3 class="text-base font-bold leading-snug">現金兌換／一般信用卡</h3>
+              <p class="text-[11px] text-sec-muted mt-1">一般信用卡外幣手續費 +1.95% CBF</p>
+
+              <div class="mt-5 pt-4 border-t border-subtle space-y-2.5">
+                <div>
+                  <div class="text-[11px] text-sec-muted">現金直計（0% 手續費）</div>
+                  <div id="fx-cash-hkd" class="text-xl font-bold tabular-nums mt-0.5">HK$1,022.0</div>
+                </div>
+                <div>
+                  <div class="text-[11px] text-sec-muted">一般信用卡實付（+1.95%）</div>
+                  <div id="fx-std-hkd" class="text-2xl font-extrabold tabular-nums mt-0.5 text-rose-500">HK$1,041.9</div>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-subtle text-[11px] text-sec-muted">
+              適合只收現金嘅拉麵店、神社香油錢與小食攤。
+            </div>
+          </div>
+
+          <!-- Card 2: Hang Seng MMPOWER Overseas (Winner Highlight) -->
+          <div class="rounded-bento p-5 sm:p-6 flex flex-col justify-between bg-gradient-to-br from-[#0071e3] via-[#005bb8] to-[#0b2a5b] text-white shadow-xl shadow-blue-600/20 relative overflow-hidden">
+            <div class="absolute -right-8 -top-8 w-32 h-32 rounded-full bg-white/15 blur-2xl pointer-events-none"></div>
+            <div class="relative z-10">
+              <span class="inline-block px-2.5 py-1 rounded-full text-[10px] font-bold bg-amber-400 text-black mb-3">👑 日本現場最抵</span>
+              <h3 class="text-base font-bold leading-snug">恒生 MMPOWER<br/>外幣海外簽賬</h3>
+              <p class="text-[11px] text-blue-100 mt-1">6% +FUN Dollars − 1.95% CBF = <strong>淨賺 4.05%</strong></p>
+
+              <div class="mt-5 pt-4 border-t border-white/20">
+                <div class="text-[11px] text-blue-100">扣除淨回贈後實付</div>
+                <div id="fx-mmpower-overseas-hkd" class="text-3xl font-extrabold tabular-nums tracking-tight mt-0.5">HK$980.6</div>
+                <div class="mt-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-400/20 border border-emerald-300/40 text-emerald-200 text-[11px] font-bold">
+                  <span>比一般卡慳</span>
+                  <span id="fx-mmpower-overseas-save" class="tabular-nums">HK$61.3</span>
+                </div>
+              </div>
+            </div>
+            <div class="relative z-10 mt-4 pt-3 border-t border-white/15 text-[11px] text-blue-100 leading-relaxed">
+              百貨血拼、藥妝免稅、Gundam 模型與現場簽賬首選（切記揀 <strong>JPY 日圓結算</strong>，切勿選 DCC 港幣！）。
+            </div>
+          </div>
+
+          <!-- Card 3: Hang Seng MMPOWER Online -->
+          <div class="card-light rounded-bento p-5 sm:p-6 flex flex-col justify-between ring-1 ring-appleBlue/25">
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-full text-[10px] font-bold bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 mb-3">🌐 網上預付首選</span>
+              <h3 class="text-base font-bold leading-snug">恒生 MMPOWER<br/>網購簽賬</h3>
+              <p class="text-[11px] text-sec-muted mt-1">5% +FUN Dollars（港元網購免 1.95% CBF）</p>
+
+              <div class="mt-5 pt-4 border-t border-subtle">
+                <div class="text-[11px] text-sec-muted">扣除 5% 回贈後實付</div>
+                <div id="fx-mmpower-online-hkd" class="text-3xl font-extrabold tabular-nums tracking-tight mt-0.5 text-emerald-500">HK$970.9</div>
+                <div class="mt-2 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 text-[11px] font-bold">
+                  <span>實賺回贈</span>
+                  <span id="fx-mmpower-online-save" class="tabular-nums">HK$51.1</span>
+                </div>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-subtle text-[11px] text-sec-muted leading-relaxed">
+              適合 Trip.com（配 <span class="font-mono font-bold text-appleBlue">vpexreesgk</span>）、酒店網付及三嶋亭線上付款連結。
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       4. HAVE FUN IN KANSAI PASS — 3 ADVANCED STRATEGY SIMULATOR
+       ========================================================== -->
+  <section id="pass-simulator" class="sec-studio-white py-20 sm:py-28 px-4 sm:px-6 border-t border-subtle">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div class="max-w-2xl">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-appleBlue mb-2">Have Fun in Kansai Simulator</p>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">關西樂享週遊券・三套進階打法模擬器。</h2>
+          <p class="text-sec-muted text-sm sm:text-lg mt-3 leading-relaxed">
+            已 5 折入手 3 套（HK$110.26/套）。切換三種進階打法並自由點擊開關 8 大設施，實時比較回本率與淨慳金額。
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-2 text-[11px] font-mono">
+          <button onclick="copyText('1359050152125904', '已複製 Trip.com 訂單編號')" class="px-3 py-1.5 rounded-full bg-pill-subtle hover:bg-appleBlue hover:text-white transition font-semibold">訂單: 1359050152125904 ⧉</button>
+          <button onclick="copyText('6883', '已複製 PIN：6883')" class="px-3 py-1.5 rounded-full bg-pill-subtle hover:bg-appleBlue hover:text-white transition font-semibold">PIN: 6883 ⧉</button>
+        </div>
+      </div>
+
+      <!-- 3 Strategy Tabs -->
+      <div class="reveal grid grid-cols-1 md:grid-cols-3 gap-3 mb-6">
+        <button id="ptab-golden" onclick="switchPassStrategy('golden')" class="text-left p-4 rounded-2xl border-2 border-appleBlue bg-appleBlue/10 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-appleBlue">打法 1 · 最穩陣推薦</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-appleBlue text-white">3 套現有</span>
+          </div>
+          <div class="font-bold text-sm sm:text-base mt-1">預設黃金打法（2+1 組合）</div>
+          <p class="text-[11px] text-sec-muted mt-1 leading-relaxed">2 套同步 1/3 開通橫跨神戶＋第 3 套前段換美食券或留待 2027/08 前再用。</p>
+        </button>
+
+        <button id="ptab-hybrid" onclick="switchPassStrategy('hybrid')" class="text-left p-4 rounded-2xl border border-subtle bg-pill-subtle hover:border-appleBlue/50 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-amber-500">打法 2 · 零浪費混搭</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-pill-subtle text-sec-muted">3 套 + 單買飛</span>
+          </div>
+          <div class="font-bold text-sm sm:text-base mt-1">1 人用 Pass + 1 人單買飛</div>
+          <p class="text-[11px] text-sec-muted mt-1 leading-relaxed">把第 3 套直接拆入高單價設施（如神戶浪漫協奏曲號 ¥2,500），另 1 人現場單買。</p>
+        </button>
+
+        <button id="ptab-four" onclick="switchPassStrategy('four')" class="text-left p-4 rounded-2xl border border-subtle bg-pill-subtle hover:border-appleBlue/50 transition-all">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-emerald-500">打法 3 · 火力全開</span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-full bg-pill-subtle text-sec-muted">補買第 4 張</span>
+          </div>
+          <div class="font-bold text-sm sm:text-base mt-1">獨立單補買第 4 張（共 12 格）</div>
+          <p class="text-[11px] text-sec-muted mt-1 leading-relaxed">多加 HK$110.26 湊齊雙人 × 6 設施（大阪＋神戶船/纜車全包），實測額外淨賺額。</p>
+        </button>
+      </div>
+
+      <!-- 7-Day Activation Window Bar -->
+      <div class="reveal card-light rounded-bento p-5 sm:p-6 mb-6">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-appleBlue"></span>
+            <h3 id="pass-window-title" class="text-sm sm:text-base font-bold">7 日啟用黃金視窗：1月3日開通 → 1月9日神戶到期</h3>
+          </div>
+          <span id="pass-window-note" class="text-[11px] font-semibold px-3 py-1 rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-300">
+            ⚠️ 1/3 前切勿誤掃第 1 & 2 套 QR Code
+          </span>
+        </div>
+        <div class="grid grid-cols-7 gap-1.5 sm:gap-2.5">
+          <div class="rounded-2xl p-2 sm:p-3 text-center bg-appleBlue text-white shadow-md shadow-blue-500/25">
+            <div class="text-[10px] font-bold opacity-85">D1 開通</div>
+            <div class="text-xs sm:text-sm font-extrabold">1/3</div>
+            <div class="text-[10px] text-blue-100 truncate">梅田+遊艇</div>
+          </div>
+          <div class="rounded-2xl p-2 sm:p-3 text-center bg-pill-subtle">
+            <div class="text-[10px] font-bold text-sec-muted">D2</div>
+            <div class="text-xs sm:text-sm font-extrabold">1/4</div>
+            <div class="text-[10px] text-sec-muted truncate">大阪慢活</div>
+          </div>
+          <div class="rounded-2xl p-2 sm:p-3 text-center bg-pill-subtle">
+            <div class="text-[10px] font-bold text-sec-muted">D3</div>
+            <div class="text-xs sm:text-sm font-extrabold">1/5</div>
+            <div class="text-[10px] text-sec-muted truncate">京都三嶋亭</div>
+          </div>
+          <div class="rounded-2xl p-2 sm:p-3 text-center bg-pill-subtle">
+            <div class="text-[10px] font-bold text-sec-muted">D4</div>
+            <div class="text-xs sm:text-sm font-extrabold">1/6</div>
+            <div class="text-[10px] text-sec-muted truncate">宇治+高達</div>
+          </div>
+          <div class="rounded-2xl p-2 sm:p-3 text-center bg-appleBlue text-white shadow-md shadow-blue-500/25">
+            <div class="text-[10px] font-bold opacity-85">D5 神戶</div>
+            <div class="text-xs sm:text-sm font-extrabold">1/7</div>
+            <div class="text-[10px] text-blue-100 truncate">布引纜車</div>
+          </div>
+          <div class="rounded-2xl p-2 sm:p-3 text-center bg-pill-subtle">
+            <div class="text-[10px] font-bold text-sec-muted">D6</div>
+            <div class="text-xs sm:text-sm font-extrabold">1/8</div>
+            <div class="text-[10px] text-sec-muted truncate">姬路好古園</div>
+          </div>
+          <div class="rounded-2xl p-2 sm:p-3 text-center bg-gradient-to-br from-rose-500/20 to-amber-500/20 border border-amber-500/30">
+            <div class="text-[10px] font-bold text-amber-600 dark:text-amber-300">D7 截止</div>
+            <div class="text-xs sm:text-sm font-extrabold">1/9</div>
+            <div class="text-[10px] text-sec-muted truncate">有馬/神戶船</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Simulator Stats Dashboard -->
+      <div class="reveal grid grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+        <div class="card-light rounded-[24px] p-5">
+          <div class="text-xs font-medium text-sec-muted">所選設施總原價（雙人）</div>
+          <div id="sim-retail-jpy" class="text-2xl sm:text-3xl font-bold mt-1 tabular-nums tracking-tight">¥15,000</div>
+          <div id="sim-retail-hkd" class="text-[11px] text-sec-muted mt-1">約 HK$772.5</div>
+        </div>
+        <div class="card-light rounded-[24px] p-5">
+          <div class="text-xs font-medium text-sec-muted">實付總成本（Pass±單飛）</div>
+          <div id="sim-cost-hkd" class="text-2xl sm:text-3xl font-bold mt-1 tabular-nums tracking-tight text-appleBlue">HK$330.8</div>
+          <div id="sim-cost-sub" class="text-[11px] text-sec-muted mt-1">3 套 × HK$110.26</div>
+        </div>
+        <div class="card-light rounded-[24px] p-5">
+          <div class="text-xs font-medium text-sec-muted">即時淨慳金額</div>
+          <div id="sim-saved-hkd" class="text-2xl sm:text-3xl font-bold mt-1 tabular-nums tracking-tight text-emerald-500">+HK$441.7</div>
+          <div id="sim-saved-sub" class="text-[11px] text-emerald-600 dark:text-emerald-400 mt-1">輕鬆超額回本！</div>
+        </div>
+        <div class="card-light rounded-[24px] p-5">
+          <div class="flex items-center justify-between gap-1">
+            <span class="text-xs font-medium text-sec-muted">回報效率 ROI</span>
+            <span id="sim-quota-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-300">9 / 9 格</span>
+          </div>
+          <div id="sim-roi-pct" class="text-2xl sm:text-3xl font-bold mt-1 tabular-nums tracking-tight">234%</div>
+          <div class="w-full h-1.5 rounded-full bg-pill-subtle mt-2 overflow-hidden">
+            <div id="sim-roi-bar" class="h-full rounded-full bg-gradient-to-r from-appleBlue to-emerald-500 transition-all duration-500" style="width: 78%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Strategy Explanation Banner -->
+      <div id="sim-strategy-tip" class="reveal mb-6 p-4 rounded-2xl bg-pill-subtle border border-subtle text-xs sm:text-sm leading-relaxed">
+        <!-- Rendered by JS -->
+      </div>
+
+      <!-- 8 Interactive Clickable Facility Cards -->
+      <div id="sim-facility-grid" class="reveal grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       5. COMPLETE 12-DAY HOURLY ITINERARY (DUAL VIEW MODE)
+       ========================================================== -->
+  <section id="itinerary" class="sec-studio-light py-20 sm:py-28 px-4 sm:px-6 border-t border-subtle">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal text-center max-w-2xl mx-auto mb-8">
+        <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-appleBlue mb-2">12-Day Granular Masterplan</p>
+        <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">12 日全足本逐小時詳程。</h2>
+        <p class="text-sec-muted text-sm sm:text-lg mt-3">
+          每日 6 至 8 個完整時段、實測交通接駁、確認代碼與內行貼士零刪減。自由切換「畫廊卡片」或「詳盡時間軸」。
+        </p>
+      </div>
+
+      <!-- Sticky Frosted Control Bar -->
+      <div class="sticky top-[94px] lg:top-[72px] z-30 flex flex-col items-center gap-2 mb-10">
+        <div class="frosted-bar rounded-3xl sm:rounded-full p-1.5 shadow-lg flex flex-wrap items-center justify-center gap-1.5 max-w-full">
+          <!-- Region Filters -->
+          <div class="flex items-center gap-1 overflow-x-auto hide-scrollbar px-0.5">
+            <button onclick="filterItinerary('all')" data-region="all" class="itin-filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-appleBlue text-white transition whitespace-nowrap">
+              全部 12 日
+            </button>
+            <button onclick="filterItinerary('osaka')" data-region="osaka" class="itin-filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium text-sec-muted hover:opacity-80 transition whitespace-nowrap">
+              大阪 (12/30–1/4)
+            </button>
+            <button onclick="filterItinerary('kyoto')" data-region="kyoto" class="itin-filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium text-sec-muted hover:opacity-80 transition whitespace-nowrap">
+              京都·宇治 (1/5–1/6)
+            </button>
+            <button onclick="filterItinerary('kobe')" data-region="kobe" class="itin-filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium text-sec-muted hover:opacity-80 transition whitespace-nowrap">
+              神戶·姬路 (1/7–1/10)
+            </button>
+          </div>
+
+          <div class="hidden sm:block w-px h-6 bg-black/10 dark:bg-white/15 mx-1"></div>
+
+          <!-- View Mode Toggle -->
+          <div class="inline-flex items-center p-0.5 rounded-full bg-pill-subtle">
+            <button id="vbtn-gallery" onclick="switchItineraryView('gallery')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-black shadow-sm transition whitespace-nowrap">
+              🖼️ 畫廊卡片模式
+            </button>
+            <button id="vbtn-timeline" onclick="switchItineraryView('timeline')" class="px-3.5 py-1.5 rounded-full text-xs font-semibold text-sec-muted hover:opacity-85 transition whitespace-nowrap">
+              📋 詳盡時間軸（全部展開）
+            </button>
+          </div>
+        </div>
+
+        <!-- V2 Quick Day Jump Strip (D1-D12) + Instant Keyword Search -->
+        <div class="frosted-bar rounded-2xl sm:rounded-full px-3 py-1.5 shadow-md flex flex-wrap items-center justify-center gap-2 max-w-full">
+          <div id="day-jump-strip" class="flex items-center gap-1 overflow-x-auto hide-scrollbar max-w-[88vw] sm:max-w-none">
+            <!-- Rendered by JS -->
+          </div>
+          <div class="hidden md:block w-px h-4 bg-black/10 dark:bg-white/15"></div>
+          <div class="relative flex items-center">
+            <span class="text-xs opacity-60 mr-1.5">🔍</span>
+            <input id="itin-search-input" type="search" placeholder="搜尋景點 / 美食 / 預約碼…" oninput="handleItinerarySearch(this.value)" class="bg-transparent text-xs font-medium placeholder:text-sec-muted focus:outline-none w-40 sm:w-48" />
+          </div>
+        </div>
+      </div>
+
+      <div id="itinerary-container">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       6. 15 CURATED TABELOG HIGH-SCORE GOURMET LIBRARY
+       ========================================================== -->
+  <section id="gourmet" class="sec-titanium-dark py-20 sm:py-28 px-4 sm:px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div class="max-w-2xl">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-amber-300 mb-2">15 Tabelog Curated Restaurants</p>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight text-white">15 間嚴選高分就近美食庫。</h2>
+          <p class="text-neutral-400 text-sm sm:text-lg mt-3 leading-relaxed">
+            每道料理配專屬和風色盤與插畫圖標，絕無文不對圖；所有港幣折算價均與上方匯率引擎實時聯動（目前匯率 <span id="gourmet-live-rate" class="font-mono font-bold text-amber-300">0.0515</span>）。
+          </p>
+        </div>
+
+        <!-- Area Filter Pills + Sort Controls -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-2.5 self-start lg:self-auto max-w-full">
+          <div class="inline-flex p-1.5 rounded-full bg-white/10 border border-white/10 overflow-x-auto hide-scrollbar max-w-full">
+            <button onclick="filterGourmet('all')" data-garea="all" class="gourmet-filter-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-white text-black transition whitespace-nowrap">
+              全部 15 間
+            </button>
+            <button onclick="filterGourmet('osaka')" data-garea="osaka" class="gourmet-filter-btn px-3.5 py-2 rounded-full text-xs font-medium text-neutral-300 hover:text-white transition whitespace-nowrap">
+              大阪難波·高津 (6)
+            </button>
+            <button onclick="filterGourmet('kyoto')" data-garea="kyoto" class="gourmet-filter-btn px-3.5 py-2 rounded-full text-xs font-medium text-neutral-300 hover:text-white transition whitespace-nowrap">
+              京都·宇治 (4)
+            </button>
+            <button onclick="filterGourmet('kobe')" data-garea="kobe" class="gourmet-filter-btn px-3.5 py-2 rounded-full text-xs font-medium text-neutral-300 hover:text-white transition whitespace-nowrap">
+              神戶·姬路 (5)
+            </button>
+          </div>
+          <select id="gourmet-sort" onchange="sortGourmet(this.value)" aria-label="排序美食" class="px-3.5 py-2.5 rounded-full text-xs font-semibold bg-white/10 text-white border border-white/15 focus:outline-none cursor-pointer">
+            <option value="default" class="bg-neutral-900 text-white">✨ 推薦順序</option>
+            <option value="rating" class="bg-neutral-900 text-white">★ Tabelog 高分優先</option>
+            <option value="priceAsc" class="bg-neutral-900 text-white">💴 人均由平至貴</option>
+            <option value="priceDesc" class="bg-neutral-900 text-white">🥩 頂級盛宴優先</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="gourmet-grid" class="reveal grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       7. TRAVEL UTILITY TOOLBOX
+       ========================================================== -->
+  <section id="toolbox" class="sec-studio-light py-20 sm:py-28 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="reveal max-w-2xl mb-12">
+        <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-appleBlue mb-2">Smart Travel Utilities</p>
+        <h2 class="text-3xl sm:text-5xl font-bold tracking-tight">隨身旅行工具箱。</h2>
+        <p class="text-sec-muted text-sm sm:text-lg mt-3">
+          Apple 圓環進度防中伏清單（自動儲存）、6 地點全螢幕司機大字卡、Mastercard 禮賓部代訂教學，以及日本餐廳／退稅常用日文一鍵複製。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+        <!-- Left (7 cols): Apple Activity Ring Pre-Trip Checklist -->
+        <div class="reveal lg:col-span-7 card-light rounded-bento p-6 sm:p-8 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-4 pb-6 mb-6 border-b border-subtle">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-appleBlue">Pre-Trip Checklist</span>
+                <h3 class="text-2xl font-bold mt-0.5">出發前防中伏清單</h3>
+                <p class="text-xs text-sec-muted mt-1">勾選狀態自動寫入本機瀏覽器，離線照常記錄</p>
+              </div>
+
+              <!-- Animated Apple Activity Ring SVG -->
+              <div class="relative w-20 h-20 shrink-0 flex items-center justify-center">
+                <svg class="w-20 h-20" viewBox="0 0 80 80">
+                  <circle cx="40" cy="40" r="32" fill="none" stroke="currentColor" class="opacity-10" stroke-width="7"></circle>
+                  <circle id="activity-ring-circle" cx="40" cy="40" r="32" fill="none" stroke="url(#ringGrad)" stroke-width="7" stroke-linecap="round" stroke-dasharray="201.06" stroke-dashoffset="201.06" class="ring-progress"></circle>
+                  <defs>
+                    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#0071e3" />
+                      <stop offset="100%" stop-color="#34c759" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                  <span id="ring-percent" class="text-sm font-bold tabular-nums">0%</span>
+                  <span id="ring-count" class="text-[10px] text-sec-muted">0/8</span>
+                </div>
+              </div>
+            </div>
+
+            <div id="checklist-list" class="space-y-2.5">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-subtle flex items-center justify-between text-xs text-sec-muted">
+            <span>達成 100% 即可輕鬆上機！</span>
+            <button onclick="resetChecklist()" class="text-appleBlue hover:underline font-semibold">重設清單</button>
+          </div>
+        </div>
+
+        <!-- Right (5 cols): Quick Action Hub + Japanese Phrase Vault -->
+        <div class="lg:col-span-5 space-y-6">
+
+          <!-- Taxi & Concierge Launchpad -->
+          <div class="reveal reveal-delay-1 card-light rounded-bento p-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-appleBlue">Instant Launchpad</span>
+            <h3 class="text-xl font-bold mt-0.5 mb-4">現場救命快捷鍵</h3>
+
+            <div class="grid grid-cols-1 gap-3">
+              <button onclick="openTaxiModal('osaka')" class="w-full text-left p-4 rounded-2xl bg-gradient-to-r from-[#0071e3] to-[#0055b3] text-white hover:opacity-95 transition flex items-center justify-between shadow-lg shadow-blue-600/20 active:scale-[0.99]">
+                <div>
+                  <div class="font-bold text-sm sm:text-base">🚕 全螢幕的士司機大字卡</div>
+                  <div class="text-[11px] text-blue-100 mt-0.5">6 大住宿與名店日文地址即時切換</div>
+                </div>
+                <span class="text-lg">→</span>
+              </button>
+
+              <button onclick="openModal('concierge-modal')" class="w-full text-left p-4 rounded-2xl bg-amber-500/15 border border-amber-500/35 hover:bg-amber-500/20 transition flex items-center justify-between active:scale-[0.99]">
+                <div>
+                  <div class="font-bold text-sm sm:text-base text-amber-700 dark:text-amber-300">💳 MMPOWER Mastercard 禮賓部代訂</div>
+                  <div class="text-[11px] text-sec-muted mt-0.5">免費廣東話代訂「焼肉ホルモン万千」步驟與範本</div>
+                </div>
+                <span class="text-lg text-amber-600 dark:text-amber-300">→</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Practical Japanese Phrases One-Tap Copy -->
+          <div class="reveal reveal-delay-2 card-light rounded-bento p-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-500">Japanese Phrasebook</span>
+            <h3 class="text-xl font-bold mt-0.5 mb-4">實用日文一鍵複製／出示</h3>
+
+            <div id="jp-phrases-list" class="space-y-2.5">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- V2 Pocket JPY/HKD Trip Spend Ledger -->
+      <div class="reveal mt-6 card-light rounded-bento p-6 sm:p-8">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 mb-6 border-b border-subtle">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-500">Live Pocket Spend Ledger</span>
+            <h3 class="text-2xl font-bold mt-0.5">隨身消費速記簿（自動計 MMPOWER 淨實付）</h3>
+            <p class="text-xs text-sec-muted mt-1">買完模型、藥妝或食完大餐隨手記一筆，本機自動儲存並即時按匯率與卡種折算港幣實付。</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="px-4 py-2.5 rounded-2xl bg-pill-subtle border border-subtle text-right">
+              <div class="text-[10px] text-sec-muted uppercase">累計日圓消費</div>
+              <div id="ledger-total-jpy" class="text-lg font-extrabold tabular-nums">¥0</div>
+            </div>
+            <div class="px-4 py-2.5 rounded-2xl bg-appleBlue/10 border border-appleBlue/25 text-right">
+              <div class="text-[10px] text-appleBlue font-semibold uppercase">折算港幣淨實付</div>
+              <div id="ledger-total-hkd" class="text-lg font-extrabold text-appleBlue tabular-nums">HK$0.0</div>
+            </div>
+            <div class="px-4 py-2.5 rounded-2xl bg-emerald-500/10 border border-emerald-500/25 text-right">
+              <div class="text-[10px] text-emerald-600 dark:text-emerald-400 font-semibold uppercase">MMPOWER 已賺回贈</div>
+              <div id="ledger-total-saved" class="text-lg font-extrabold text-emerald-500 tabular-nums">+HK$0.0</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add Expense Form -->
+        <form onsubmit="addLedgerItem(event)" class="grid grid-cols-1 sm:grid-cols-12 gap-3 mb-5">
+          <input id="ledger-title" type="text" required placeholder="項目（如：Gundam Base 限定模型 / 藥妝）" class="sm:col-span-5 px-4 py-3 rounded-2xl bg-pill-subtle border border-subtle text-xs sm:text-sm font-medium focus:outline-none focus:ring-2 focus:ring-appleBlue" />
+          <input id="ledger-jpy" type="number" min="1" step="1" required placeholder="日圓 ¥" class="sm:col-span-3 px-4 py-3 rounded-2xl bg-pill-subtle border border-subtle text-xs sm:text-sm font-mono font-bold focus:outline-none focus:ring-2 focus:ring-appleBlue" />
+          <select id="ledger-method" class="sm:col-span-2 px-3 py-3 rounded-2xl bg-pill-subtle border border-subtle text-xs font-semibold focus:outline-none cursor-pointer">
+            <option value="mmpower_fx">💳 MMPOWER 海外 (-4.05%)</option>
+            <option value="mmpower_online">🌐 MMPOWER 網購 (-5%)</option>
+            <option value="cash">💴 現金 JPY</option>
+          </select>
+          <button type="submit" class="sm:col-span-2 py-3 px-4 rounded-2xl bg-appleBlue hover:bg-appleBlueHover text-white font-bold text-xs sm:text-sm transition active:scale-95 shadow-md shadow-blue-500/20">
+            ＋ 記一筆
+          </button>
+        </form>
+
+        <div id="ledger-list" class="space-y-2 max-h-64 overflow-y-auto pr-1">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div class="mt-4 pt-4 border-t border-subtle flex flex-wrap items-center justify-between gap-2 text-xs text-sec-muted">
+          <span id="ledger-count-label">共 0 筆記錄（儲存在此裝置瀏覽器）</span>
+          <div class="flex items-center gap-4">
+            <button type="button" onclick="copyLedgerSummary()" class="text-appleBlue hover:underline font-semibold">複製帳單摘要 ⧉</button>
+            <button type="button" onclick="clearLedger()" class="text-rose-500 hover:underline font-semibold">清空記帳</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       APPLE MINIMALIST FOOTER
+       ========================================================== -->
+  <footer class="sec-titanium-dark border-t border-white/10 py-12 px-4 sm:px-6 text-center">
+    <div class="max-w-6xl mx-auto">
+      <p class="text-sm font-semibold text-white tracking-tight">Kansai 26–27｜關西冬日紀行</p>
+      <p class="text-xs text-neutral-500 mt-2">
+        2026年12月30日 — 2027年1月10日 · Peach MM068 / MM067 · 大阪 · 京都 · 宇治 · 神戶 · 姬路
+      </p>
+    </div>
+  </footer>
+
+  <!-- V2 FLOATING ACTION DOCK -->
+  <div id="fab-dock" class="hidden-dock fixed right-4 sm:right-6 bottom-6 z-[80] flex flex-col items-end gap-2.5">
+    <button onclick="jumpToToday()" class="fab-btn inline-flex items-center gap-2 pl-3.5 pr-4 py-2.5 rounded-full text-white text-xs font-semibold shadow-2xl active:scale-95 transition hover:border-amber-300/60">
+      <span>📅</span><span id="fab-today-label">今日行程</span>
+    </button>
+    <button onclick="openTaxiModal('osaka')" class="fab-btn w-11 h-11 rounded-full text-white text-lg shadow-2xl active:scale-95 transition flex items-center justify-center" aria-label="司機大字卡">🚕</button>
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="fab-btn w-11 h-11 rounded-full text-white text-lg shadow-2xl active:scale-95 transition flex items-center justify-center" aria-label="返回頂部">↑</button>
+  </div>
+
+  <!-- ==========================================================
+       MODAL 1: FULLSCREEN TAXI DRIVER CARD (6 LOCATIONS)
+       ========================================================== -->
+  <div id="taxi-modal" class="fixed inset-0 z-[90] hidden items-center justify-center bg-black/85 modal-backdrop p-4" onclick="closeModalOnBackdrop(event, 'taxi-modal')">
+    <div class="modal-animate w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-[30px] bg-white text-black p-6 sm:p-9 shadow-2xl relative">
+      <button onclick="closeModal('taxi-modal')" aria-label="關閉" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-black/10 hover:bg-black/15 flex items-center justify-center text-base font-bold transition">✕</button>
+
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black text-white text-xs sm:text-sm font-bold mb-4">
+        <span>🚕</span>
+        <span>運転手さん、ここまでお願いします。</span>
+      </div>
+
+      <!-- 6 Instant Destination Tabs -->
+      <div id="taxi-pills" class="flex flex-wrap gap-1.5 mb-5">
+        <!-- Rendered by JS -->
+      </div>
+
+      <h3 id="taxi-jp-name" class="text-2xl sm:text-4xl font-black tracking-tight leading-snug text-black mb-3 break-words"></h3>
+      <p id="taxi-jp-addr" class="text-xl sm:text-3xl font-extrabold leading-relaxed text-neutral-900 bg-neutral-100 p-4 sm:p-5 rounded-2xl border-2 border-black/10 break-words"></p>
+
+      <div class="mt-5 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-neutral-600">
+        <div>
+          <div id="taxi-en-addr" class="font-medium"></div>
+          <div id="taxi-note" class="text-xs text-appleBlue font-semibold mt-1"></div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 shrink-0">
+          <a id="taxi-maps-btn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-full bg-neutral-900 text-white font-semibold text-xs sm:text-sm hover:bg-neutral-700 transition">
+            Google Maps ↗
+          </a>
+          <button id="taxi-copy-btn" class="px-5 py-2.5 rounded-full bg-appleBlue text-white font-semibold text-xs sm:text-sm hover:bg-appleBlueHover transition">
+            複製日文地址
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       MODAL 2: DAY DETAIL MODAL (SPACIOUS MOBILE TOP PADDING + PREV/NEXT)
+       ========================================================== -->
+  <div id="day-modal" class="fixed inset-0 z-[90] hidden items-center justify-center bg-black/80 modal-backdrop p-3 sm:p-5" onclick="closeModalOnBackdrop(event, 'day-modal')">
+    <div class="modal-animate no-lift w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-[28px] card-light shadow-2xl relative">
+      <button onclick="closeModal('day-modal')" aria-label="關閉" class="sticky top-3 float-right mr-3 mt-3 z-30 w-9 h-9 rounded-full bg-black/65 hover:bg-black/85 text-white backdrop-blur-md border border-white/25 flex items-center justify-center font-bold transition shadow-lg">✕</button>
+      <div id="day-modal-content" class="-mt-12">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       MODAL 3: HANG SENG MMPOWER MASTERCARD CONCIERGE GUIDE
+       ========================================================== -->
+  <div id="concierge-modal" class="fixed inset-0 z-[90] hidden items-center justify-center bg-black/85 modal-backdrop p-4" onclick="closeModalOnBackdrop(event, 'concierge-modal')">
+    <div class="modal-animate w-full max-w-xl max-h-[88vh] overflow-y-auto rounded-[28px] bg-[#161618] text-white border border-white/15 p-6 sm:p-8 shadow-2xl relative">
+      <button onclick="closeModal('concierge-modal')" aria-label="關閉" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center font-bold transition">✕</button>
+
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-400/20 text-amber-300 border border-amber-400/30 mb-3">
+        💳 恒生 MMPOWER World Mastercard 免費權益
+      </span>
+      <h3 class="text-xl sm:text-2xl font-bold tracking-tight pr-8">免費搵 Mastercard 禮賓部代訂<br/>「焼肉ホルモン万千」</h3>
+      <p class="text-xs sm:text-sm text-neutral-300 mt-2 leading-relaxed">
+        大阪長堀橋 Tabelog 高分內臟燒肉神店「焼肉ホルモン万千」座位極少且只接受日文電話預約。憑 MMPOWER 附帶嘅 <strong class="text-white">Mastercard Concierge</strong> 即可免費由專人致電代訂！
+      </p>
+
+      <div class="mt-5 space-y-3 text-xs sm:text-sm">
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+          <div class="font-bold text-amber-300 mb-1">Step 1 · 聯絡 Mastercard 禮賓服務</div>
+          <p class="text-neutral-300 leading-relaxed">致電 MMPOWER 卡背客服熱線要求轉駁「Mastercard World 禮賓服務」，或經 Mastercard Concierge 網上平台提交需求（支援廣東話溝通）。</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+          <div class="font-bold text-amber-300 mb-1">Step 2 · 直接複製以下代訂範本發送</div>
+          <div class="text-neutral-200 font-mono text-[11px] leading-relaxed bg-black/50 p-3 rounded-xl mt-2 border border-white/10">
+            你好，本人持有恒生 MMPOWER World Mastercard，煩請協助致電預訂以下大阪餐廳：<br/>
+            ・餐廳名稱：焼肉ホルモン万千（長堀橋）<br/>
+            ・地址：大阪府大阪市中央区島之内 2-13-9 右田ビル 1F<br/>
+            ・首選日期時間：2027年1月2日（六）20:00（備選：12月31日晚上，留意逢週一公休）<br/>
+            ・人數：2 位大人｜要求：席のみ予約（現場單點，必點蒜蓉鹽燒牛舌）<br/>
+            ・預約人英文名：NG CHI HANG
+          </div>
+        </div>
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10">
+          <div class="font-bold text-amber-300 mb-1">Step 3 · 收取電郵確認並準時赴約</div>
+          <p class="text-neutral-300 leading-relaxed">禮賓部會喺餐廳營業時間（18:00 後）用流利日文代打電話，約 1–2 個工作天電郵回覆結果，全免代訂手續費。</p>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        <button onclick="copyText('你好，本人持有恒生 MMPOWER World Mastercard，煩請協助致電預訂大阪餐廳「焼肉ホルモン万千（大阪府大阪市中央区島之内 2-13-9 右田ビル 1F）」。首選日期：2027年1月2日（六）20:00（備選：12月31日晚上），人數：2位大人，席のみ予約（現場單點）。預約人：NG CHI HANG。謝謝！', '已複製禮賓部代訂範本！')" class="flex-1 py-3 px-5 rounded-full bg-appleBlue hover:bg-appleBlueHover text-white font-semibold text-sm transition">
+          一鍵複製代訂範本
+        </button>
+        <button onclick="closeModal('concierge-modal')" class="py-3 px-5 rounded-full bg-white/10 hover:bg-white/20 text-white text-sm font-medium transition">
+          關閉
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================
+       APPLICATION JAVASCRIPT ENGINE
+       ========================================================== -->
+  <script>
+    /* ----------------------------------------------------------
+       GLOBAL STATE & SAFE STORAGE
+       ---------------------------------------------------------- */
+    let liveRate = 0.0515;
+    let taxFreeEnabled = false;
+    let activePassStrategy = 'golden';
+    let activeRegion = 'all';
+    let itineraryView = 'gallery';
+    let itinSearchQuery = '';
+    let activeGourmetArea = 'all';
+    let activeGourmetSort = 'default';
+    let currentOpenDayNum = null;
+
+    function safeGetStorage(key, fallback) {
+      try {
+        const val = localStorage.getItem(key);
+        return val !== null ? val : fallback;
+      } catch (e) {
+        return fallback;
+      }
+    }
+
+    function safeSetStorage(key, val) {
+      try { localStorage.setItem(key, val); } catch (e) {}
+    }
+
+    function escHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, ch => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch]));
+    }
+
+    /* ----------------------------------------------------------
+       TOAST & IFRAME-SAFE CLIPBOARD
+       ---------------------------------------------------------- */
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('apple-toast');
+      document.getElementById('apple-toast-msg').textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-4');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-4');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function copyText(text, toastMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(toastMsg || '已複製到剪貼簿');
+      } catch (e) {
+        showToast('請手動複製選取文字');
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* ----------------------------------------------------------
+       THEME TOGGLE
+       ---------------------------------------------------------- */
+    function toggleTheme() {
+      const html = document.documentElement;
+      const next = html.getAttribute('data-theme') === 'dark' ? 'keynote' : 'dark';
+      html.setAttribute('data-theme', next);
+      safeSetStorage('kansai_pro_theme', next);
+      updateThemeUI(next);
+    }
+
+    function updateThemeUI(theme) {
+      document.getElementById('theme-icon').textContent = theme === 'dark' ? '☀️' : '🌙';
+      document.getElementById('theme-label').textContent = theme === 'dark' ? '明亮' : '深鈦';
+    }
+
+    /* ----------------------------------------------------------
+       LIVE COUNTDOWN TO 2026-12-30 01:45 HKT
+       ---------------------------------------------------------- */
+    const departureTs = new Date('2026-12-30T01:45:00+08:00').getTime();
+    function updateCountdown() {
+      const diff = departureTs - Date.now();
+      const navEl = document.getElementById('nav-countdown');
+      if (diff <= 0) {
+        ['cd-days','cd-hours','cd-mins','cd-secs'].forEach(id => document.getElementById(id).textContent = '00');
+        if (navEl) navEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span>關西旅程進行中！</span>';
+        return;
+      }
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff / 3600000) % 24);
+      const m = Math.floor((diff / 60000) % 60);
+      const s = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+      const secEl = document.getElementById('cd-secs');
+      const nextSec = String(s).padStart(2, '0');
+      if (secEl.textContent !== nextSec) {
+        secEl.textContent = nextSec;
+        secEl.classList.remove('tick');
+        void secEl.offsetWidth;
+        secEl.classList.add('tick');
+      }
+      if (navEl) {
+        navEl.innerHTML = `<span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span><span>MM068 倒數 ${d}日 ${String(h).padStart(2,'0')}時</span>`;
+      }
+    }
+
+    function updateDualClocks() {
+      const now = new Date();
+      const hkEl = document.getElementById('clock-hk');
+      const jpEl = document.getElementById('clock-jp');
+      if (hkEl) {
+        hkEl.textContent = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Asia/Hong_Kong', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+        }).format(now);
+      }
+      if (jpEl) {
+        jpEl.textContent = new Intl.DateTimeFormat('en-GB', {
+          timeZone: 'Asia/Tokyo', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+        }).format(now);
+      }
+    }
+
+    /* ----------------------------------------------------------
+       ACCOMMODATIONS & 6-LOCATION TAXI DRIVER BIG CARD
+       ---------------------------------------------------------- */
+    const taxiLocations = {
+      osaka: {
+        tabLabel: '大阪高津民宿',
+        dates: '12/30–1/4（5 晚・1/5 朝 Check-out）',
+        bookingId: 'HMTFFWCT4J',
+        bookingLabel: 'Airbnb: HMTFFWCT4J',
+        name: '大阪高津 Airbnb 民宿',
+        jpName: '大阪市中央区高津 1丁目8-4',
+        jpAddr: '〒542-0072 大阪府大阪市中央区高津 1-8-4',
+        enAddr: '1-chōme-8-4 Kōzu, Chuo Ward, Osaka 542-0072',
+        note: '近谷町九丁目／日本橋站，步行即達高津宮、道頓堀、千日前及日本橋模型街。'
+      },
+      kisshan: {
+        tabLabel: '肉處きっしゃん難波店',
+        jpName: '黒毛和牛焼肉 肉處 きっしゃん なんば店（髙島屋 8F）',
+        jpAddr: '〒542-8510 大阪府大阪市中央区難波 5-1-18 なんばダイニングメゾン 8F',
+        enAddr: 'Namba Dining Maison 8F, 5-1-18 Namba, Chuo Ward, Osaka',
+        note: '12/30 (三) 19:00 獨立包廂和牛燒肉｜預約編號：SEA283859'
+      },
+      kyoto: {
+        tabLabel: '御宿野乃京都七條',
+        dates: '1/5–1/7（2 晚）',
+        bookingId: '101107610727',
+        bookingLabel: 'ID: 101107610727',
+        name: '天然溫泉 蓮花之湯 御宿野乃京都七條',
+        jpName: '天然温泉 蓮花の湯 御宿野乃京都七条',
+        jpAddr: '〒600-8146 京都府京都市下京区材木町 491',
+        enAddr: '491 Zaimokuchō, Shimogyo Ward, Kyoto 600-8146',
+        note: '京都站步行 7 分鐘｜全館榻榻米＋蓮花之湯天然溫泉＋21:30 免費宵夜拉麵。'
+      },
+      mishimatei: {
+        tabLabel: '三嶋亭本店',
+        jpName: '三嶋亭 本店（寺町三条）',
+        jpAddr: '〒604-8035 京都府京都市中京区寺町通三条下る桜之町 405',
+        enAddr: '405 Sakuranocho, Teramachi-dori Sanjo-sagaru, Nakagyo Ward, Kyoto',
+        note: '1/5 (二) 13:00 壽喜燒午餐｜預約 ID：637718（當日 10:30 大阪出發）'
+      },
+      kobe: {
+        tabLabel: '神戶蒙特利酒店',
+        dates: '1/7–1/10（3 晚）',
+        bookingId: '101028604715',
+        bookingLabel: 'ID: 101028604715',
+        name: '神戶蒙特利酒店（Hotel Monterey Kobe）',
+        jpName: 'ホテルモントレ神戸',
+        jpAddr: '〒650-0011 兵庫県神戸市中央区下山手通 2-11-13',
+        enAddr: '2-11-13 Shimoyamatedori, Chuo Ward, Kobe 650-0011',
+        note: 'JR 三ノ宮站步行 6 分鐘｜歐陸修道院風格，去北野、布引纜車與神戶港都極近。'
+      },
+      himeji: {
+        tabLabel: '姬路城・好古園',
+        jpName: '姫路城・好古園（大手門前）',
+        jpAddr: '〒670-0012 兵庫県姫路市本町 68',
+        enAddr: '68 Honmachi, Himeji, Hyogo 670-0012',
+        note: '1/8 (五) 姬路一日遊｜現場或官網購 ¥2,600 共通券，17:00 留意冬日燈飾。'
+      }
+    };
+
+    function switchHotelTab(key) {
+      document.querySelectorAll('.hotel-tab').forEach(btn => {
+        btn.classList.remove('bg-white', 'text-black', 'font-semibold');
+        btn.classList.add('text-neutral-300');
+      });
+      const active = document.getElementById(`htab-${key}`);
+      if (active) {
+        active.classList.add('bg-white', 'text-black', 'font-semibold');
+        active.classList.remove('text-neutral-300');
+      }
+      const h = taxiLocations[key];
+      document.getElementById('hotel-panel').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <span class="text-xs font-bold text-amber-300">${h.dates}</span>
+          <button onclick="copyText('${h.bookingId}', '已複製住宿確認號：${h.bookingId}')" class="text-[11px] font-mono font-semibold text-sky-300 bg-sky-500/15 px-2.5 py-0.5 rounded-full border border-sky-400/25 hover:bg-sky-500/25 transition">${h.bookingLabel} ⧉</button>
+        </div>
+        <h4 class="text-lg sm:text-xl font-bold text-white">${h.name}</h4>
+        <p class="text-xs font-mono text-neutral-300 mt-1.5">${h.enAddr}</p>
+        <p class="text-xs text-neutral-400 mt-2 leading-relaxed">${h.note}</p>
+        <div class="mt-4 flex flex-wrap gap-2.5">
+          <button onclick="copyText('${h.jpAddr}', '已複製日文地址')" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium border border-white/15 transition active:scale-95">
+            複製日文地址
+          </button>
+          <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.jpName + ' ' + h.jpAddr)}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium border border-white/15 transition active:scale-95">
+            Google Maps ↗
+          </a>
+          <button onclick="openTaxiModal('${key}')" class="px-4 py-2 rounded-full bg-appleBlue hover:bg-appleBlueHover text-white text-xs font-semibold transition active:scale-95 shadow-lg shadow-blue-500/25">
+            🚕 司機大字卡
+          </button>
+        </div>
+      `;
+    }
+
+    function openTaxiModal(key) {
+      renderTaxiCard(key || 'osaka');
+      openModal('taxi-modal');
+    }
+
+    function renderTaxiCard(key) {
+      const loc = taxiLocations[key] || taxiLocations.osaka;
+      document.getElementById('taxi-pills').innerHTML = Object.keys(taxiLocations).map(k => `
+        <button onclick="renderTaxiCard('${k}')" class="px-3 py-1.5 rounded-full text-xs font-semibold transition ${k === key ? 'bg-appleBlue text-white shadow' : 'bg-neutral-100 text-neutral-700 hover:bg-neutral-200'}">
+          ${taxiLocations[k].tabLabel}
+        </button>
+      `).join('');
+
+      document.getElementById('taxi-jp-name').textContent = loc.jpName;
+      document.getElementById('taxi-jp-addr').textContent = loc.jpAddr;
+      document.getElementById('taxi-en-addr').textContent = loc.enAddr;
+      document.getElementById('taxi-note').textContent = loc.note || '';
+      const mapsBtn = document.getElementById('taxi-maps-btn');
+      if (mapsBtn) mapsBtn.href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(loc.jpName + ' ' + loc.jpAddr)}`;
+      document.getElementById('taxi-copy-btn').onclick = () => copyText(`${loc.jpName}\n${loc.jpAddr}`, '已複製日文名稱及地址');
+    }
+
+    /* ----------------------------------------------------------
+       3. LIVE FX ENGINE + 10% TAX-FREE + MMPOWER COMPARISON
+       ---------------------------------------------------------- */
+    async function fetchLiveExchangeRate() {
+      const dot = document.getElementById('fx-status-dot');
+      const txt = document.getElementById('fx-status-text');
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 5000);
+      try {
+        const res = await fetch('https://open.er-api.com/v6/latest/JPY', { signal: controller.signal });
+        clearTimeout(timeout);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        if (data && data.rates && data.rates.HKD) {
+          liveRate = parseFloat(data.rates.HKD.toFixed(4));
+          dot.className = 'w-2 h-2 rounded-full bg-emerald-500';
+          txt.textContent = `即時匯率已同步 · 1 JPY = HK$${liveRate.toFixed(4)}`;
+          syncRateInputs();
+          recalcFX();
+          return;
+        }
+        throw new Error('Invalid payload');
+      } catch (err) {
+        clearTimeout(timeout);
+        liveRate = 0.0515;
+        dot.className = 'w-2 h-2 rounded-full bg-amber-400';
+        txt.textContent = `離線備援匯率 · 1 JPY = HK$${liveRate.toFixed(4)}（可手動調整）`;
+        syncRateInputs();
+        recalcFX();
+      }
+    }
+
+    function syncRateInputs() {
+      document.getElementById('fx-rate-input').value = liveRate.toFixed(4);
+      const sliderVal = Math.min(0.0600, Math.max(0.0450, liveRate));
+      document.getElementById('fx-rate-slider').value = sliderVal.toFixed(4);
+    }
+
+    function syncRateFromSlider() {
+      liveRate = parseFloat(document.getElementById('fx-rate-slider').value) || 0.0515;
+      document.getElementById('fx-rate-input').value = liveRate.toFixed(4);
+      document.getElementById('fx-status-dot').className = 'w-2 h-2 rounded-full bg-appleBlue';
+      document.getElementById('fx-status-text').textContent = `已手動鎖定匯率 · 1 JPY = HK$${liveRate.toFixed(4)}`;
+      recalcFX();
+    }
+
+    function syncRateFromInput() {
+      const val = parseFloat(document.getElementById('fx-rate-input').value);
+      if (!isNaN(val) && val > 0.01 && val < 0.2) {
+        liveRate = val;
+        document.getElementById('fx-rate-slider').value = Math.min(0.0600, Math.max(0.0450, liveRate)).toFixed(4);
+        document.getElementById('fx-status-dot').className = 'w-2 h-2 rounded-full bg-appleBlue';
+        document.getElementById('fx-status-text').textContent = `已手動鎖定匯率 · 1 JPY = HK$${liveRate.toFixed(4)}`;
+        recalcFX();
+      }
+    }
+
+    function setFxPreset(jpy) {
+      document.getElementById('fx-jpy-input').value = jpy;
+      recalcFX();
+    }
+
+    function toggleTaxFree() {
+      taxFreeEnabled = !taxFreeEnabled;
+      const btn = document.getElementById('taxfree-toggle');
+      const knob = document.getElementById('taxfree-knob');
+      btn.setAttribute('aria-checked', String(taxFreeEnabled));
+      if (taxFreeEnabled) {
+        btn.classList.remove('bg-neutral-400/50');
+        btn.classList.add('bg-appleBlue');
+        knob.classList.remove('translate-x-0.5');
+        knob.classList.add('translate-x-5');
+      } else {
+        btn.classList.add('bg-neutral-400/50');
+        btn.classList.remove('bg-appleBlue');
+        knob.classList.add('translate-x-0.5');
+        knob.classList.remove('translate-x-5');
+      }
+      recalcFX();
+    }
+
+    function recalcFX() {
+      const rawJpy = Math.max(0, parseFloat(document.getElementById('fx-jpy-input').value) || 0);
+      const warnBox = document.getElementById('taxfree-warning');
+      const okBox = document.getElementById('taxfree-applied');
+
+      let effectiveJpy = rawJpy;
+      if (taxFreeEnabled) {
+        if (rawJpy < 5500) {
+          warnBox.classList.remove('hidden');
+          okBox.classList.add('hidden');
+          document.getElementById('taxfree-shortfall').textContent = Math.ceil(5500 - rawJpy).toLocaleString();
+          effectiveJpy = rawJpy; // Below threshold, cannot apply tax-free
+        } else {
+          warnBox.classList.add('hidden');
+          okBox.classList.remove('hidden');
+          effectiveJpy = rawJpy / 1.1;
+          document.getElementById('taxfree-jpy-net').textContent = Math.round(effectiveJpy).toLocaleString();
+          document.getElementById('taxfree-jpy-saved').textContent = Math.round(rawJpy - effectiveJpy).toLocaleString();
+        }
+      } else {
+        warnBox.classList.add('hidden');
+        okBox.classList.add('hidden');
+      }
+
+      const cashHkd = effectiveJpy * liveRate;
+      const stdCardHkd = cashHkd * 1.0195;                      // +1.95% CBF
+      const mmpowerOverseasHkd = cashHkd * (1 + 0.0195 - 0.06); // Net -4.05% vs cash
+      const mmpowerOnlineHkd = cashHkd * (1 - 0.05);            // Net -5% (HKD online)
+
+      const overseasSaveVsStd = stdCardHkd - mmpowerOverseasHkd;
+      const onlineRebate = cashHkd - mmpowerOnlineHkd;
+
+      document.getElementById('fx-cash-hkd').textContent = `HK$${cashHkd.toFixed(1)}`;
+      document.getElementById('fx-std-hkd').textContent = `HK$${stdCardHkd.toFixed(1)}`;
+      document.getElementById('fx-mmpower-overseas-hkd').textContent = `HK$${mmpowerOverseasHkd.toFixed(1)}`;
+      document.getElementById('fx-mmpower-overseas-save').textContent = `HK$${overseasSaveVsStd.toFixed(1)}`;
+      document.getElementById('fx-mmpower-online-hkd').textContent = `HK$${mmpowerOnlineHkd.toFixed(1)}`;
+      document.getElementById('fx-mmpower-online-save').textContent = `HK$${onlineRebate.toFixed(1)}`;
+
+      // Sync live HKD prices across Gourmet Library & Pass Simulator
+      const rateBadge = document.getElementById('gourmet-live-rate');
+      if (rateBadge) rateBadge.textContent = liveRate.toFixed(4);
+      renderGourmet();
+      renderPassSimulator();
+      if (typeof renderLedger === 'function') renderLedger();
+    }
+
+    /* ----------------------------------------------------------
+       4. HAVE FUN IN KANSAI PASS — 3 ADVANCED STRATEGY SIMULATOR
+       ---------------------------------------------------------- */
+    const PASS_UNIT_HKD = 110.26;
+    const passFacilitiesList = [
+      { id: 'umeda',     name: '梅田藍天大廈 空中庭園展望台', city: '大阪・1/3 15:00前', priceJpy: 2000, icon: '🏙️', art: 'art-sky',    note: '15:00 前免費入場，360° 露天空中展望台。' },
+      { id: 'wonder',    name: '道頓堀水上觀光船 Wonder Cruise', city: '大阪・1/3 晚間',   priceJpy: 2000, icon: '🚤', art: 'art-neon',   note: '格力高看板水面夜遊，就在高津民宿旁。' },
+      { id: 'nunobiki',  name: '神戶布引香草園＋來回纜車',     city: '神戶・1/7 黃昏',   priceJpy: 2000, icon: '🚡', art: 'art-kobe',   note: '上山睇神戶千萬夜景（出發前核對檢修日）。' },
+      { id: 'concerto',  name: '神戶浪漫協奏曲號觀光船',       city: '神戶・1/7–1/9',   priceJpy: 2500, icon: '🚢', art: 'art-kobe',   note: '高單價港灣郵輪，亦可作布引檢修日完美替補。' },
+      { id: 'gozabune',  name: '大阪城御座船',                 city: '大阪・1/2–1/4',   priceJpy: 1500, icon: '🏯', art: 'art-castle', note: '乘黃金仿古船遊護城河近距離仰望天守閣。' },
+      { id: 'bohboh',    name: '神戶港遊覽船 boh boh KOBE',    city: '神戶・1/8–1/9',   priceJpy: 1800, icon: '⚓', art: 'art-sky',    note: '60 分鐘輕鬆遊神戶港與造船廠地標。' },
+      { id: 'yakiniku298', name: '298 燒肉 ¥1,000 優惠券',     city: '大阪・12/31–1/2', priceJpy: 1000, icon: '🥩', art: 'dish-wagyu', note: '適合用第 3 套於前段折抵雙人餐費。' },
+      { id: 'fugetsu',   name: '鶴橋風月大阪燒 ¥1,000 優惠券', city: '大阪・12/31–1/2', priceJpy: 1000, icon: '🥞', art: 'dish-suki',  note: '老字號鐵板大阪燒，一單即扣 ¥1,000。' }
+    ];
+
+    // Selections per strategy tab
+    const passSelections = {
+      golden: {
+        // 2 passes shared (each 3 slots = 6 slots) + 3rd pass (up to 3 slots solo vouchers)
+        selectedIds: ['umeda', 'wonder', 'nunobiki', 'yakiniku298', 'fugetsu'],
+        tip: '<strong>💡 預設黃金打法解析：</strong>第 1 & 2 套留待 <strong>1/3</strong> 同步開通，二人同行兌換「梅田展望台 + 道頓堀遊艇 + 1/7 神戶布引纜車」（共 6 格）；<strong>第 3 套</strong>於 12/31–1/2 換 298 燒肉 / 鶴橋風月優惠券（或成張留到 2027/08/28 前下次飛關西再用！）。'
+      },
+      hybrid: {
+        // 2 passes for 3 pair items (6 slots) + 3rd pass for 1 person on 3 extra high-value items while partner buys 1 single ticket
+        selectedIds: ['umeda', 'wonder', 'nunobiki', 'concerto', 'bohboh', 'gozabune'],
+        tip: '<strong>💡 1人用 Pass + 1人單買飛混搭解析：</strong>如果唔想留券到下次、又想玩多 2–3 個神戶／大阪高價船遊，第 3 套由其中 1 人用嚟換「浪漫協奏曲號 ¥2,500 + boh boh KOBE ¥1,800 + 御座船 ¥1,500」，另 1 人現場單買飛——單計第 3 套本身已值 ¥5,800（近 HK$300），照樣大幅回本！'
+      },
+      four: {
+        // Buy 1 extra 50% off pass (HK$110.26) -> 4 passes = 12 slots -> 2 people × 6 high-value facilities
+        selectedIds: ['umeda', 'wonder', 'nunobiki', 'concerto', 'bohboh', 'gozabune'],
+        tip: '<strong>💡 獨立補買第 4 張（共 4 套 / 12 格）解析：</strong>只需多加 <strong>HK$110.26</strong> 補多一張 5 折 Pass，兩人即可齊齊免單買飛玩足 6 大景點（梅田 + 道頓堀遊艇 + 布引纜車 + 浪漫協奏曲號 + boh boh 船 + 御座船），比「1人單買飛」再額外慳多近 <strong>HK$180+</strong>！'
+      }
+    };
+
+    function switchPassStrategy(strategy) {
+      activePassStrategy = strategy;
+      ['golden', 'hybrid', 'four'].forEach(key => {
+        const el = document.getElementById(`ptab-${key}`);
+        if (key === strategy) {
+          el.className = 'text-left p-4 rounded-2xl border-2 border-appleBlue bg-appleBlue/10 transition-all shadow-sm';
+        } else {
+          el.className = 'text-left p-4 rounded-2xl border border-subtle bg-pill-subtle hover:border-appleBlue/50 transition-all';
+        }
+      });
+      renderPassSimulator();
+    }
+
+    function toggleSimFacility(id) {
+      const arr = passSelections[activePassStrategy].selectedIds;
+      const idx = arr.indexOf(id);
+      if (idx > -1) arr.splice(idx, 1);
+      else arr.push(id);
+      renderPassSimulator();
+    }
+
+    function renderPassSimulator() {
+      const strat = passSelections[activePassStrategy];
+      const chosen = passFacilitiesList.filter(f => strat.selectedIds.includes(f.id));
+      // Sort descending by JPY price to assign highest value facilities to passes first
+      const sorted = [...chosen].sort((a, b) => b.priceJpy - a.priceJpy);
+
+      let totalRetailJpy = 0;
+      let totalCostHkd = 0;
+      let usedSlots = 0;
+      let maxSlots = 9;
+      let costSub = '';
+
+      if (activePassStrategy === 'golden') {
+        maxSlots = 9;
+        // First 3 high-value items are pair attractions (2 people each = 6 slots), rest are 1-voucher restaurant discounts (1 slot each)
+        sorted.forEach((f, idx) => {
+          const isVoucher = f.priceJpy <= 1000;
+          if (!isVoucher && idx < 3) {
+            totalRetailJpy += f.priceJpy * 2;
+            usedSlots += 2;
+          } else {
+            totalRetailJpy += f.priceJpy;
+            usedSlots += 1;
+          }
+        });
+        totalCostHkd = PASS_UNIT_HKD * 3;
+        costSub = '3 套現有 × HK$110.26';
+      } else if (activePassStrategy === 'hybrid') {
+        maxSlots = 9;
+        let singleTicketJpy = 0;
+        sorted.forEach((f, idx) => {
+          totalRetailJpy += f.priceJpy * 2; // Both people experience it
+          if (idx < 3) {
+            usedSlots += 2; // Both covered by Pass 1 & 2
+          } else if (idx < 6) {
+            usedSlots += 1; // 1 person covered by Pass 3, partner buys single ticket
+            singleTicketJpy += f.priceJpy;
+          } else {
+            singleTicketJpy += f.priceJpy * 2;
+          }
+        });
+        const singleTicketHkd = singleTicketJpy * liveRate;
+        totalCostHkd = (PASS_UNIT_HKD * 3) + singleTicketHkd;
+        costSub = `3 套 Pass + 單買飛 ¥${singleTicketJpy.toLocaleString()}`;
+      } else {
+        maxSlots = 12;
+        let overflowJpy = 0;
+        sorted.forEach((f, idx) => {
+          totalRetailJpy += f.priceJpy * 2;
+          if (idx < 6) {
+            usedSlots += 2; // Both covered by 4 passes (12 slots total)
+          } else {
+            overflowJpy += f.priceJpy * 2;
+          }
+        });
+        totalCostHkd = (PASS_UNIT_HKD * 4) + (overflowJpy * liveRate);
+        costSub = overflowJpy > 0
+          ? `4 套 Pass + 超額單飛 ¥${overflowJpy.toLocaleString()}`
+          : '4 套 × HK$110.26（含補買第 4 張）';
+      }
+
+      const retailHkd = totalRetailJpy * liveRate;
+      const savedHkd = retailHkd - totalCostHkd;
+      const roi = totalCostHkd > 0 ? Math.round((retailHkd / totalCostHkd) * 100) : 0;
+
+      document.getElementById('sim-retail-jpy').textContent = `¥${totalRetailJpy.toLocaleString()}`;
+      document.getElementById('sim-retail-hkd').textContent = `約 HK$${retailHkd.toFixed(1)}（按 ${liveRate.toFixed(4)} 計）`;
+      document.getElementById('sim-cost-hkd').textContent = `HK$${totalCostHkd.toFixed(1)}`;
+      document.getElementById('sim-cost-sub').textContent = costSub;
+
+      const savedEl = document.getElementById('sim-saved-hkd');
+      savedEl.textContent = `${savedHkd >= 0 ? '+' : ''}HK$${savedHkd.toFixed(1)}`;
+      savedEl.className = `text-2xl sm:text-3xl font-bold mt-1 tabular-nums tracking-tight ${savedHkd >= 0 ? 'text-emerald-500' : 'text-amber-500'}`;
+      document.getElementById('sim-saved-sub').textContent = savedHkd >= 0 ? '已超額回本！' : '可點選更多高單價設施';
+
+      const quotaBadge = document.getElementById('sim-quota-badge');
+      quotaBadge.textContent = `${usedSlots} / ${maxSlots} 格`;
+      quotaBadge.className = `text-[10px] font-bold px-2 py-0.5 rounded-full ${usedSlots > maxSlots ? 'bg-amber-500/20 text-amber-600' : 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-300'}`;
+
+      document.getElementById('sim-roi-pct').textContent = `${roi}%`;
+      document.getElementById('sim-roi-bar').style.width = `${Math.min(100, Math.max(8, roi / 3.2))}%`;
+      document.getElementById('sim-strategy-tip').innerHTML = strat.tip;
+
+      // Render 8 clickable facility cards
+      document.getElementById('sim-facility-grid').innerHTML = passFacilitiesList.map(item => {
+        const isSel = strat.selectedIds.includes(item.id);
+        const hkdSingle = (item.priceJpy * liveRate).toFixed(0);
+        return `
+          <div onclick="toggleSimFacility('${item.id}')" class="card-light rounded-[24px] overflow-hidden cursor-pointer select-none transition-all ${isSel ? 'ring-2 ring-appleBlue' : 'opacity-65 hover:opacity-100'}">
+            <div class="${item.art} p-4 text-white relative">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-2xl">${item.icon}</span>
+                <span class="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold transition ${isSel ? 'bg-appleBlue text-white shadow' : 'bg-white/15 text-white/80'}">${isSel ? '✓' : '+'}</span>
+              </div>
+              <div class="mt-3 flex items-end justify-between gap-2">
+                <span class="text-[11px] font-medium text-white/80">${item.city}</span>
+                <span class="font-mono text-xs font-bold bg-black/45 px-2 py-0.5 rounded-lg">¥${item.priceJpy.toLocaleString()} <span class="text-white/70 font-normal">≈$${hkdSingle}</span></span>
+              </div>
+            </div>
+            <div class="p-4">
+              <h4 class="font-bold text-sm leading-snug">${item.name}</h4>
+              <p class="text-[11px] text-sec-muted mt-1 leading-relaxed">${item.note}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /* ----------------------------------------------------------
+       5. COMPLETE 12-DAY GRANULAR ITINERARY (ZERO OMISSIONS)
+       ---------------------------------------------------------- */
+    const itineraryData = [
+      {
+        dayNum: 1, date: '12月30日', weekday: '三', region: 'osaka', cityLabel: '大阪',
+        title: '紅眼機抵埠 → Bounce 寄存 → 難波包廂和牛燒肉',
+        hotel: '大阪高津民宿（Airbnb: HMTFFWCT4J）',
+        passTag: '3 項已確認預訂',
+        art: 'art-osaka', icon: '✈️',
+        quickCopies: [
+          { label: 'Peach Ref: 2ZPZEY', val: '2ZPZEY' },
+          { label: 'Bounce PIN: 192 568', val: '192568' },
+          { label: 'きっしゃん: SEA283859', val: 'SEA283859' }
+        ],
+        details: [
+          { time: '01:45', title: '香港機場 T1 乘 Peach MM068 起飛', desc: '預訂編號 2ZPZEY｜座位 5E、5F。紅眼機記得帶眼罩頸枕，上機補眠落機即戰。', badge: 'MM068' },
+          { time: '06:10', title: '抵達關西機場 KIX T2 → 接駁往 T1 轉南海電鐵', desc: '過關領行李後搭免費接駁車去 T1，轉乘南海電鐵空港急行／Rapi:t 直奔南海難波站。' },
+          { time: '09:30', title: 'Bounce 行李寄存（近高津・解放雙手）', desc: '抵達寄存點放低大喼｜確認 PIN 碼：192 568（記得 18:00 前返去領取）。', badge: 'PIN: 192 568' },
+          { time: '10:30', title: '千日前「千とせ 本店」肉吸早午餐', desc: '大阪人早餐靈魂！清甜昆布柴魚湯浸滑嫩牛肉＋半熟蛋拌飯（小玉），紅眼機落地一碗熱湯即刻回魂。備選：附近 Tabelog 百名店「釜たけうどん」。⚠️ 年末營業時間出發前喺 Google Maps 再確認。', badge: '地道早午餐' },
+          { time: '12:30', title: '難波・日本橋輕鬆逛街買禦寒物品', desc: '先熟悉高津與日本橋周邊地形，買定暖包、藥妝與飲品。' },
+          { time: '15:00', title: '領回行李入住「大阪高津民宿」沖涼叉電', desc: '地址：1-chōme-8-4 Kōzu, Chuo Ward, Osaka 542-0072｜Airbnb: HMTFFWCT4J。沖個熱水涼小睡補回紅眼機精神！', badge: 'HMTFFWCT4J' },
+          { time: '19:00', title: '肉處 きっしゃん 難波店（獨立包廂和牛燒肉）', desc: '高島屋 Namba Dining Maison 8F｜預約 ID：SEA283859。首夜嘆佐賀／松阪級數和牛！', badge: 'SEA283859' },
+          { time: '21:15', title: '道頓堀散步消食・早點回房休息', desc: '漫步格力高看板與道頓堀川夜景，買宵夜飲品步行返高津民宿。' }
+        ],
+        transport: 'KIX T2 免費接駁車 → T1 南海電鐵往南海難波（約 45 分鐘）；高津、千日前、日本橋、難波均於步行圈內。',
+        proTip: '第 1 & 2 套樂享週遊券今晚千萬唔好掃碼！留到 1月3日先開通先至覆蓋到 1月7日神戶行程。'
+      },
+      {
+        dayNum: 2, date: '12月31日', weekday: '四・除夕', region: 'osaka', cityLabel: '大阪',
+        title: '高津宮・空堀商店街 → 心齋橋掃貨 → 神社/道頓堀跨年',
+        hotel: '大阪高津民宿 (2/5)',
+        passTag: '可用第 3 套 Pass',
+        art: 'art-neon', icon: '🎆',
+        quickCopies: [
+          { label: 'Pass 訂單: 1359050152125904', val: '1359050152125904' },
+          { label: 'Pass PIN: 6883', val: '6883' }
+        ],
+        details: [
+          { time: '09:30', title: '高津宮除夕散步 → 空堀商店街昭和喫茶早餐', desc: '民宿門口就係千年古社「高津宮」，睇住神社準備迎新年；再行 5 分鐘到懷舊「空堀商店街」，喺老喫茶店食厚多士＋手沖咖啡，地道又唔使同旅行團逼。', badge: '在地私房' },
+          { time: '11:30', title: '心齋橋 PARCO & 美國村潮牌尋寶', desc: '行心齋橋 PARCO 動漫潮玩樓層（Chiikawa、Capcom、日系選物），再轉去美國村睇古著潮鞋。' },
+          { time: '14:30', title: '難波百貨及商店街除夕最後衝刺', desc: '⚠️ 日本除夕（大晦日）大型百貨多數於 18:00 提早打烊，心儀免稅品務必下晝買齊！' },
+          { time: '16:30', title: '嘆咖啡小休＋整理戰利品回民宿', desc: '先將重甸甸戰利品放返高津民宿，換保暖外套準備迎接除夕跨年夜。' },
+          { time: '18:30', title: '【第 3 套 Pass 換餐飲券】除夕豐盛晚餐', desc: '用第 3 套樂享週遊券折抵 298 燒肉 / 鶴橋風月，或食味乃家大阪燒、かに道樂嘆蟹！', badge: '第 3 套 Pass' },
+          { time: '22:30', title: '難波八阪神社／道頓堀除夕跨年倒數', desc: '感受大阪除夕街頭熱鬧氣氛，或者去難波八阪神社排隊迎接 2027 新年第一敲鐘！' }
+        ],
+        transport: '高津民宿步行 10–15 分鐘直達心齋橋、美國村與難波；或乘御堂筋線／千日前線僅 1 站。',
+        proTip: '12月31日好多私營餐廳會提早收舖，建議 18:30 前入座晚餐；買免稅記得帶護照正本＋用 MMPOWER 碌 JPY！'
+      },
+      {
+        dayNum: 3, date: '1月1日', weekday: '五・元旦', region: 'osaka', cityLabel: '大阪',
+        title: '元旦初詣 → 13:00 VASARA 和服延泊 → 搶福袋',
+        hotel: '大阪高津民宿 (3/5)',
+        passTag: 'VASARA ID: 625980',
+        art: 'art-kimono', icon: '👘',
+        quickCopies: [
+          { label: 'VASARA ID: 625980', val: '625980' }
+        ],
+        details: [
+          { time: '09:30', title: '元旦初詣祈福（難波八阪神社 / 住吉大社）', desc: '去「巨型獅子殿」抽 2027 第一支御神籤求好運，或者搭南海本線 10 分鐘去大阪最強能量點「住吉大社」。' },
+          { time: '11:30', title: '難波輕食午餐（免弄髒一陣著和服）', desc: '食清淡日式定飯或咖啡多士，預留輕鬆時間行去和服店。' },
+          { time: '13:00', title: 'VASARA 和服體驗（延泊方案・翌日歸還）', desc: '預約 ID：625980｜已加購延泊翌日歸還，成晚唔使趕還衫！⚠️ 出發前必檢護照／身分證正本與低領保暖 Heattech。', badge: '必帶護照!' },
+          { time: '14:30', title: '法善寺橫丁＆大阪城公園和服外拍', desc: '石板小巷、水掛不動明王燈籠，再轉往大阪城公園外圍護城河影大器新年情侶寫真。' },
+          { time: '17:00', title: '梅田／難波元旦初賣搶新年福袋', desc: '行開門營業嘅商場與藥妝商店街搶元旦限定福袋（部分大型百貨 1/2 先開賣）。' },
+          { time: '19:30', title: '【第 3 套 Pass 換優惠券】元旦晚餐＋輕鬆返民宿', desc: '繼續善用第 3 套優惠券折抵晚飯，著住靚和服慢慢散步返高津民宿影多兩張先除衫！', badge: '第 3 套 Pass' }
+        ],
+        transport: '難波八阪神社、法善寺橫丁及 VASARA 難波店全程步行 10 分鐘內；往大阪城公園搭谷町線由谷町九丁目直達谷町四丁目（僅 2 站）。',
+        proTip: '元旦氣溫偏低，和服入面著低領 Heattech + 貼暖包喺腰背位置，影相靚又唔會凍親！'
+      },
+      {
+        dayNum: 4, date: '1月2日', weekday: '六', region: 'osaka', cityLabel: '大阪',
+        title: '歸還和服 → 大阪城重開 → 日本橋高達朝聖 → 万千燒肉',
+        hotel: '大阪高津民宿 (4/5)',
+        passTag: '忍手明開 Pass',
+        art: 'art-castle', icon: '🏯',
+        quickCopies: [],
+        details: [
+          { time: '09:30', title: '收拾和服配飾，出發歸還 VASARA 和服', desc: '核對齊全羽織、手袋與配飾，輕鬆返難波店完成延泊歸還，換返波鞋全速開行！' },
+          { time: '11:00', title: '大阪城天守閣（1月2日新年後正式重開）', desc: '避開元旦休館期，今日登天守閣俯瞰冬季大阪全景，逛豐國神社與西之丸庭園周邊。' },
+          { time: '13:30', title: '午餐：燃えよ麺助（鴨肉拉麵）或難波名店', desc: '福島區神級金黃鴨湯拉麵，或者返難波食老字號味乃家大阪燒。' },
+          { time: '15:00', title: '日本橋電電城（Den Den Town）動漫模型街朝聖', desc: '離高津民宿超近！重點逛 Joshin Super Kids Land、駿河屋、Volks、Jungle 搵 Bandai 高達與合金機甲模型！', badge: '模型朝聖' },
+          { time: '17:30', title: '新世界懷舊霓虹散步打卡', desc: '欣賞通天閣與復古昭和巨型看板夜景，影完懷舊燈光大片即轉場去食頂級燒肉。' },
+          { time: '20:00', title: '推薦晚餐：長堀橋「焼肉ホルモン万千」', desc: 'Tabelog 高分隱世燒肉神店！建議提早請 <strong>恒生 MMPOWER Mastercard 禮賓部</strong> 免費代訂，必點蒜蓉鹽燒牛舌！', badge: '禮賓部代訂' }
+        ],
+        transport: '谷町九丁目搭谷町線往谷町四丁目（大阪城）；日本橋、新世界、長堀橋均極近高津民宿，步行或搭堺筋線 1 站即達。',
+        proTip: '今日忍埋最後一日唔開第 1 & 2 套 Pass，聽日（1/3）開通先可以橫跨到 1/7 神戶布引香草園！'
+      },
+      {
+        dayNum: 5, date: '1月3日', weekday: '日', region: 'osaka', cityLabel: '大阪',
+        title: 'Pass Day 1/7 開通！梅田空中庭園＋道頓堀遊艇',
+        hotel: '大阪高津民宿 (5/5)',
+        passTag: '★ Pass Day 1/7',
+        art: 'art-sky', icon: '🏙️',
+        quickCopies: [
+          { label: 'Pass 訂單: 1359050152125904', val: '1359050152125904' },
+          { label: 'Pass PIN: 6883', val: '6883' }
+        ],
+        details: [
+          { time: '10:30', title: '難波悠閒早餐 → 搭御堂筋線前往梅田', desc: '準備今日正式開通第 1 & 2 套關西樂享週遊券（有效期 1/3 至 1/9）！', badge: '正式開通' },
+          { time: '12:00', title: '梅田 Grand Front Osaka / LUCUA 午餐與新年血拼', desc: '逛大型潮牌旗艦店、日本選物店與 1 月初賣減價，順便食頓高質日式午餐。' },
+          { time: '14:00', title: '【樂享 Pass #1】梅田藍天大廈 空中庭園展望台', desc: '務必於 15:00 前掃 QR Code 免費入場（原價 ¥2,000），漫步 173 米 360° 露天空中環形展望台！', badge: 'Pass #1' },
+          { time: '16:00', title: '梅田精品咖啡店下午茶回氣', desc: '坐低嘆手沖咖啡同日式梳乎厘鬆餅，避開黃昏人潮再返難波。' },
+          { time: '18:00', title: '【樂享 Pass #2】道頓堀水上觀光船 Wonder Cruise', desc: '先去碼頭換票再登船（原價 ¥2,000），喺水面仰望璀璨格力高霓虹看板與道頓堀夜景！', badge: 'Pass #2' },
+          { time: '19:45', title: '心齋橋最後補貨＋螃蟹／大阪燒慶祝晚餐', desc: '食かに道樂難波本店或高分居酒屋，順手掃齊心齋橋藥妝。' }
+        ],
+        transport: '御堂筋線往返難波 ⇄ 梅田（約 8 分鐘）；梅田站經地下步行通道約 9 分鐘直達梅田藍天大廈。',
+        proTip: '出發前用 Travel Contents App 綁定好 3 套 Pass，到場直接開 App 掃碼秒速進場，而且清楚見到仲剩幾多格！'
+      },
+      {
+        dayNum: 6, date: '1月4日', weekday: '一', region: 'osaka', cityLabel: '大阪',
+        title: '大阪慢活補貨日 → 日本橋模型與藥妝 → 執喼備戰京都',
+        hotel: '大阪高津民宿（1/5 朝退房）',
+        passTag: '★ Pass Day 2/7',
+        art: 'art-gundam', icon: '🤖',
+        quickCopies: [],
+        details: [
+          { time: '10:00', title: '睡到自然醒＋高津周邊慢活咖啡早餐', desc: '連玩 5 日今日放慢腳步嘆杯好咖啡，調整體力迎接京都同神戶後半程。' },
+          { time: '11:30', title: '日本橋／難波最後補掃 Gundam 模型與心水潮物', desc: '查漏補缺，睇吓前幾日心郁郁嘅模型盒或者免稅電器（滿 ¥5,500 即退稅 + MMPOWER 淨賺 4.05%）。' },
+          { time: '14:00', title: '難波高分美食午餐（味乃家 / 蟹料理 / 拉麵）', desc: '補食大阪心水美食庫入面未試過嘅名店！' },
+          { time: '16:00', title: '藥妝免稅一次過買齊（滿 ¥5,500 免稅封袋）', desc: '留意免稅消耗品封袋喺離開日本前切勿拆開；藥妝建議趁仲住緊民宿一次執入大喼。' },
+          { time: '19:00', title: '大阪最後一夜壓軸高分拉麵／燒肉', desc: '為 5 晚大阪主場畫上圓滿句號，輕鬆散步回民宿。' },
+          { time: '21:30', title: '執拾行李＋確認三嶋亭付款信＋設好明早鬧鐘', desc: '⚠️ 聽日 13:00 食三嶋亭必須 <strong>10:30 準時由大阪出發</strong>，今晚執好晒喼最安心！', badge: '明早 10:30 出發' }
+        ],
+        transport: '全程集中於高津、日本橋、難波、心齋橋步行圈，唔使舟車勞頓。',
+        proTip: '如果想減輕 1/5 搬喼去京都壓力，確認好兩個大喼重量平衡，明早預留 15 分鐘由高津去難波／大阪站。'
+      },
+      {
+        dayNum: 7, date: '1月5日', weekday: '二', region: 'kyoto', cityLabel: '大阪 → 京都',
+        title: '10:30 準時赴京都 → 13:00 三嶋亭百年壽喜燒 → 天然溫泉',
+        hotel: '御宿野乃京都七條 (1/2 · ID: 101107610727)',
+        passTag: '三嶋亭 ID: 637718',
+        art: 'art-kyoto', icon: '🍲',
+        quickCopies: [
+          { label: '三嶋亭 ID: 637718', val: '637718' },
+          { label: '御宿野乃: 101107610727', val: '101107610727' }
+        ],
+        details: [
+          { time: '10:30', title: '準時由大阪高津民宿 Check-out 出發往京都！', desc: '搭地鐵往大阪／梅田站轉乘 JR 新快速（29 分鐘直達京都站），車程連步行預足時間最穩陣。', badge: '準時出發' },
+          { time: '11:45', title: '抵達「御宿野乃京都七條」寄放所有大行李', desc: '京都站步行約 7 分鐘｜ID：101107610727。放低大喼輕裝即轉車前往寺町通！', badge: '101107610727' },
+          { time: '12:45', title: '抵達寺町通「三嶋亭 本店」報到', desc: '提早 15 分鐘到店出示預約 ID：637718（如時間緊迫直接由酒店搭的士出示「司機大字卡」約 10 分鐘即達）。' },
+          { time: '13:00', title: '三嶋亭 本店 百年熟成黑毛和牛壽喜燒午餐', desc: '¥9,922 × 2 = ¥19,844｜女將全程桌邊以砂糖醬油手煎頂級熟成和牛！⚠️ 出發前務必留意 Gmail 完成預付連結。', badge: 'ID: 637718' },
+          { time: '15:00', title: '錦市場散步消食 → 祇園花見小路＆鴨川黃昏', desc: '沿寺町通直落行錦市場買京都小漬物，黃昏時漫步花見小路與鴨川欣賞點燈古街。' },
+          { time: '18:30', title: '返御宿野乃京都七條 Check-in・浸蓮花之湯天然溫泉', desc: '全館赤腳榻榻米極致療癒！浸完大型天然溫泉仲有免費冰條任食。' },
+          { time: '21:30', title: '必食酒店招牌免費「夜鳴醬油拉麵」宵夜', desc: '浸完溫泉來一碗熱辣辣醬油拉麵，為京都首晚劃下滿分句號！' }
+        ],
+        transport: 'JR 新快速（大阪 → 京都 29 分鐘）；御宿野乃往三嶋亭搭地下鐵烏丸線轉東西線或直接搭的士（出示大字卡最省時）。',
+        proTip: '三嶋亭屬於預付制名店，未點擊 Gmail 付款連結完成結帳前預約尚未正式鎖定，出發前一定要覆核！'
+      },
+      {
+        dayNum: 8, date: '1月6日', weekday: '三', region: 'kyoto', cityLabel: '京都·宇治',
+        title: '伏見稻荷千本鳥居 → 宇治平等院＆抹茶 → Gundam Base Kyoto',
+        hotel: '御宿野乃京都七條 (2/2)',
+        passTag: '★ Pass Day 4/7',
+        art: 'art-uji', icon: '🍵',
+        quickCopies: [],
+        details: [
+          { time: '08:30', title: '伏見稻荷大社千本鳥居晨光打卡', desc: 'JR 奈良線由京都站僅 5 分鐘直達稻荷站！趁朝早旅行團未湧到前影出最純淨朱紅鳥居大道。' },
+          { time: '10:30', title: '續搭 JR 奈良線往宇治 → 漫步平等院表參道', desc: '僅 17 分鐘即抵宇治！先去中村藤吉平等院店拎籌排隊，再順路行充滿烘茶香嘅表參道。' },
+          { time: '11:15', title: '參觀國寶世界遺產「平等院鳳凰堂」', desc: '印喺 10 円日圓硬幣上嘅千年建築倒映於阿字池，冬日清澈空氣下極具美感。' },
+          { time: '13:00', title: '中村藤吉平等院店 濃抹茶盛宴＋掃茶葉手信', desc: '一邊望住宇治川一邊嘆生茶啫喱芭菲＋抹茶蕎麥麵，順手買宇治頂級煎茶、抹茶粉返香港。', badge: '宇治必食' },
+          { time: '15:30', title: '搭 JR 返京都站 → 朝聖「Gundam Base Kyoto」', desc: '位於京都站南側 AEON MALL KYOTO 4F！直掃京都限定版高達模型，機甲迷大滿足！', badge: 'Gundam Base' },
+          { time: '18:30', title: '晚餐：麵屋 豬一（米芝蓮拉麵）或 京都勝牛', desc: '想飲極致清爽魚介湯底選麵屋豬一，想食脆口 60 秒炸和牛選京都站旁京都勝牛！' },
+          { time: '21:00', title: '返御宿野乃再浸「蓮花之湯」天然溫泉＋夜鳴拉麵', desc: '把握最後一晚溫泉酒店時光，徹底放鬆小腿！' }
+        ],
+        transport: 'JR 奈良線一條線串連：京都站 → 稻荷站 (5分) → 宇治站 (17分) → 返回京都站 (20分)，零轉車極順暢。',
+        proTip: '中村藤吉平等院店極受歡迎，一到宇治建議即刻先去門口登記攞位，再去逛平等院就完全唔使乾等！'
+      },
+      {
+        dayNum: 9, date: '1月7日', weekday: '四', region: 'kobe', cityLabel: '京都 → 神戶',
+        title: 'JR 新快速赴神戶 → 神戶牛午餐 → 北野異人館 → 布引香草園夜景',
+        hotel: '神戶蒙特利酒店 (1/3 · ID: 101028604715)',
+        passTag: '★ Pass #3 回本!',
+        art: 'art-kobe', icon: '🚡',
+        quickCopies: [
+          { label: '神戶蒙特利: 101028604715', val: '101028604715' }
+        ],
+        details: [
+          { time: '09:30', title: '御宿野乃 Check-out → 搭 JR 新快速往神戶三宮', desc: '京都站搭 JR 新快速約 52 分鐘一程直達 JR 三ノ宮站，免轉車極方便。' },
+          { time: '11:00', title: '「神戶蒙特利酒店」寄放行李', desc: '三ノ宮站步行 6 分鐘（下山手通 2-11-13｜ID：101028604715）。歐陸中庭修道院風格，地點極佳！', badge: '101028604715' },
+          { time: '12:00', title: '三宮正宗神戶牛午餐（Steakland / 吉祥吉）', desc: '午市套餐性價比最高！坐鐵板吧檯睇主廚即席煎製油脂甘香嘅認證神戶牛！', badge: '午市超抵' },
+          { time: '14:00', title: '漫步「北野異人館街」百年西洋建築群', desc: '打卡風見雞館、萌黃之館，再入去明治古蹟「星巴克北野物語館」嘆杯咖啡影靚相。' },
+          { time: '16:15', title: '【樂享 Pass #3｜Day 5/7】神戶布引香草園＋來回纜車', desc: '新神戶站旁搭空中纜車上山（原價 ¥2,000），一次睇盡黃昏彩霞與神戶千萬美元夜景！至此第 1 & 2 套全數超額回本！', badge: 'Pass #3 回本!' },
+          { time: '19:30', title: '返三宮 Check-in 休息＋神戶夜宵（明石燒／居酒屋）', desc: '落山暖笠笠食一盤「たちばな」高湯明石燒，或者行三宮高架下居酒屋小酌。' }
+        ],
+        transport: 'JR 新快速（京都 → 三ノ宮 52 分鐘）；北野異人館與新神戶纜車站之間步行約 15 分鐘或搭神戶 City Loop 巴士。',
+        proTip: '⚠️ 出發前 1 星期記住上布引香草園官網核對 1 月冬季例行檢修日；若適逢檢修，即場用 Pass 轉換「神戶浪漫協奏曲號觀光船」一樣超值！'
+      },
+      {
+        dayNum: 10, date: '1月8日', weekday: '五', region: 'kobe', cityLabel: '神戶 ⇄ 姬路',
+        title: '國寶姬路城＋好古園九大庭園 → 神戶港塔夜景',
+        hotel: '神戶蒙特利酒店 (2/3)',
+        passTag: '★ Pass Day 6/7',
+        art: 'art-himeji', icon: '🏯',
+        quickCopies: [],
+        details: [
+          { time: '09:00', title: 'JR 三ノ宮站搭山陽本線新快速直達姬路站', desc: '車程約 40 分鐘，朝早順光影純白白鷺城天守閣效果最通透！' },
+          { time: '10:00', title: '買「姬路城＋好古園共通券 ¥2,600」登大天守', desc: '於現場或官網預購共通券最抵。入天守須脫鞋行六層木樓梯，⚠️ 冬天木地板極凍，必著厚襪！', badge: '共通券 ¥2,600' },
+          { time: '12:30', title: '好古園庭園餐廳「活水軒」穴子飯午餐', desc: '一邊透過大片落地玻璃俯瞰錦鯉池塘與瀑布借景，一邊嘆姬路名物烤星鰻（穴子）飯！', badge: '庭園景觀' },
+          { time: '14:00', title: '慢遊「好古園」九大主題庭園＋雙樹庵抹茶', desc: '江戶武家屋敷風格九大庭園清幽極致，可於數寄屋造茶室「雙樹庵」嘆抹茶配和菓子抖氣。' },
+          { time: '17:00', title: '欣賞姬路城冬日夜間點燈（留意當季亮燈安排）', desc: '傍晚 17:00 起純白城堡映照冬夜燈光極具氣勢，影完即返姬路站搭車回神戶。', badge: '17:00 點燈' },
+          { time: '19:00', title: '神戶港 Harborland & Mosaic 廣場晚餐＆神戶港塔夜景', desc: '由 JR 神戶站步行 5 分鐘至海濱，欣賞重新翻新嘅神戶港塔與紅色摩天輪海港倒影！' }
+        ],
+        transport: 'JR 山陽本線新快速（三ノ宮 ⇄ 姬路 40 分鐘）；回程於 JR 神戶站落車直達 Harborland / Mosaic。',
+        proTip: '姬路城天守閣與好古園每日 16:30 停止入園，將姬路城放朝早、好古園放中午至下晝節奏最舒服！'
+      },
+      {
+        dayNum: 11, date: '1月9日', weekday: '六', region: 'kobe', cityLabel: '神戶',
+        title: '有馬溫泉金銀雙湯 → 神戶三田 Outlets → 百年神戶洋食',
+        hotel: '神戶蒙特利酒店 (3/3)',
+        passTag: '★ Pass Day 7/7 截止',
+        art: 'art-onsen', icon: '♨️',
+        quickCopies: [],
+        details: [
+          { time: '09:00', title: '三宮巴士總站搭直達高速巴士往「有馬溫泉」', desc: '僅 30–40 分鐘免轉車直達日本三大古湯之一！' },
+          { time: '10:00', title: '漫步湯本坂溫泉街食碳酸煎餅＆有馬汽水', desc: '必試現烤脆口碳酸煎餅、清爽有馬汽水同竹中肉店即炸神戶牛可樂餅！' },
+          { time: '11:00', title: '浸泡「金之湯・銀之湯」徹底舒緩疲勞', desc: '先浸赤褐色含鐵鹽泉「金之湯」，再浸滑溜炭酸「銀之湯」，洗盡 11 日行街腳攰。', badge: '金銀雙湯' },
+          { time: '13:30', title: '神戶三田 Premium Outlets 1 月新年掃貨（或改神戶港船／動物王國）', desc: '1 月減價季掃運動波鞋與機能潮牌超抵；如想輕鬆留市區亦可改去神戶港遊覽船或神戶動物王國！', badge: 'Pass 最後日' },
+          { time: '19:00', title: '返三宮嘆神戶百年洋食「歐風料理 もん」', desc: '昭和 11 年創業名店！必點招牌炸牛排三明治（ビフカツサンド）配神戶紅酒，儀式感滿分！' },
+          { time: '21:30', title: '返神戶蒙特利酒店整理打包全部行李箱', desc: '檢查戰利品與託運重量，確認符合 Peach 樂桃航空手提及託運額度。' }
+        ],
+        transport: '三宮直達巴士往有馬溫泉（35 分鐘）；有馬溫泉轉神姬巴士往三田 Outlets（30 分鐘）；Outlets 直達巴士返三宮（50 分鐘）。',
+        proTip: '今日係第 1 & 2 套樂享週遊券 7 日有效期最後一日，如有剩餘設施額度記得今日掃埋唔好浪費！'
+      },
+      {
+        dayNum: 12, date: '1月10日', weekday: '日', region: 'kobe', cityLabel: '神戶 → 關西機場 → 香港',
+        title: '三宮最後買手信 → 神戶高速船 30 分直奔 KIX → MM067 返港',
+        hotel: '溫暖的家（1/11 凌晨抵港）',
+        passTag: 'Peach MM067',
+        art: 'art-flight', icon: '🚢',
+        quickCopies: [
+          { label: 'Peach Ref: 2ZPZEY', val: '2ZPZEY' }
+        ],
+        details: [
+          { time: '10:00', title: '神戶蒙特利酒店 Check-out，行李寄存前台', desc: '輕鬆將大喼寄放於酒店大堂，展開關西最後半日手信衝刺。' },
+          { time: '10:30', title: '三宮中心街、神戶大丸、元町買必買手信', desc: '掃齊神戶 Frantz 魔法壺布丁／士多啤梨朱古力、觀音屋芝士蛋糕與風月堂法蘭酥！' },
+          { time: '12:30', title: '神戶壓軸午餐：元町「廣重」神戶牛丼', desc: '神戶超人氣排隊神戶牛蓋飯（如排隊過長可改三宮洋食或明石燒たちばな）。', badge: '神戶牛丼' },
+          { time: '15:00', title: '返酒店領取行李 → 搭 Port Liner 前往神戶機場', desc: '由三宮站搭無人駕駛單軌 Port Liner（18 分鐘）直達神戶機場站，轉免費接駁車 2 分鐘至碼頭。' },
+          { time: '16:15', title: '乘搭「神戶－關西機場高速船 Bay Shuttle」直達 KIX', desc: '只需 30 分鐘橫渡大阪灣避開路面塞車！抵關空碼頭後搭免費接駁車直奔 KIX T2 航廈。', badge: '30分直達 KIX' },
+          { time: '18:00', title: 'KIX T2 辦理 Peach MM067 登機託運＋免稅最後補貨', desc: '預訂編號 2ZPZEY｜過關後於 T2 免稅店補買白色戀人、ROYCE 生朱古力等手信。', badge: 'Ref: 2ZPZEY' },
+          { time: '21:05', title: '乘 Peach MM067 起飛返香港，圓滿結束 12 日紀行！', desc: '翌日 1/11 00:45 平安返抵香港國際機場 T1，滿載和牛與古都回憶！' }
+        ],
+        transport: '神戶三宮 Port Liner (18分) → Bay Shuttle 海上高速船 (30分) → 免費接駁車往 KIX T2（若海面大風停航則改三宮關空利木津巴士約 65 分鐘直達）。',
+        proTip: '外國遊客憑護照買 Bay Shuttle 高速船票常有大幅折扣！記得預留時間去碼頭櫃檯買票並留意當日海況公告。'
+      }
+    ];
+
+    function filterItinerary(region) {
+      activeRegion = region;
+      document.querySelectorAll('.itin-filter-btn').forEach(btn => {
+        if (btn.dataset.region === region) {
+          btn.className = 'itin-filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-appleBlue text-white transition whitespace-nowrap shadow-sm';
+        } else {
+          btn.className = 'itin-filter-btn px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium text-sec-muted hover:opacity-80 transition whitespace-nowrap';
+        }
+      });
+      renderItinerary();
+    }
+
+    function switchItineraryView(mode) {
+      itineraryView = mode;
+      const gBtn = document.getElementById('vbtn-gallery');
+      const tBtn = document.getElementById('vbtn-timeline');
+      if (mode === 'gallery') {
+        gBtn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-black shadow-sm transition whitespace-nowrap';
+        tBtn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold text-sec-muted hover:opacity-85 transition whitespace-nowrap';
+      } else {
+        tBtn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold bg-appleBlue text-white shadow-sm transition whitespace-nowrap';
+        gBtn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold text-sec-muted hover:opacity-85 transition whitespace-nowrap';
+      }
+      renderItinerary();
+    }
+
+    function getTripTodayDayNum() {
+      const jpDateStr = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit'
+      }).format(new Date()); // YYYY-MM-DD
+      const tripDates = [
+        '2026-12-30','2026-12-31','2027-01-01','2027-01-02','2027-01-03','2027-01-04',
+        '2027-01-05','2027-01-06','2027-01-07','2027-01-08','2027-01-09','2027-01-10'
+      ];
+      const idx = tripDates.indexOf(jpDateStr);
+      return idx >= 0 ? idx + 1 : null;
+    }
+
+    function renderDayJumpStrip() {
+      const strip = document.getElementById('day-jump-strip');
+      if (!strip) return;
+      const todayNum = getTripTodayDayNum();
+      const regionDot = { osaka: 'bg-sky-400', kyoto: 'bg-rose-400', kobe: 'bg-amber-400' };
+      strip.innerHTML = itineraryData.map(d => {
+        const isToday = todayNum === d.dayNum;
+        return `
+          <button onclick="jumpToDay(${d.dayNum})" title="Day ${d.dayNum} · ${d.date} ${d.title}" class="px-2.5 py-1 rounded-full text-[11px] font-bold transition flex items-center gap-1 shrink-0 ${isToday ? 'bg-amber-400 text-black shadow' : 'bg-pill-subtle hover:bg-appleBlue hover:text-white'}">
+            <span class="w-1.5 h-1.5 rounded-full ${regionDot[d.region] || 'bg-appleBlue'}"></span>
+            <span>D${d.dayNum}</span>
+          </button>
+        `;
+      }).join('');
+      const fabLbl = document.getElementById('fab-today-label');
+      if (fabLbl) {
+        fabLbl.textContent = todayNum ? `Day ${todayNum} 今日行程` : 'Day 1 首日預覽';
+      }
+    }
+
+    function jumpToRegion(region) {
+      filterItinerary(region);
+      const sec = document.getElementById('itinerary');
+      if (sec) sec.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function jumpToDay(dayNum) {
+      if (activeRegion !== 'all' || itinSearchQuery) {
+        activeRegion = 'all';
+        itinSearchQuery = '';
+        const inp = document.getElementById('itin-search-input');
+        if (inp) inp.value = '';
+        filterItinerary('all');
+      }
+      const card = document.getElementById(`itin-day-${dayNum}`);
+      if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        card.classList.add('today-ring');
+        setTimeout(() => {
+          if (getTripTodayDayNum() !== dayNum) card.classList.remove('today-ring');
+        }, 2200);
+      }
+    }
+
+    function jumpToToday() {
+      const target = getTripTodayDayNum() || 1;
+      jumpToDay(target);
+      setTimeout(() => openDayModal(target), 350);
+    }
+
+    function handleItinerarySearch(val) {
+      itinSearchQuery = (val || '').trim().toLowerCase();
+      renderItinerary();
+    }
+
+    function renderItinerary() {
+      const container = document.getElementById('itinerary-container');
+      const todayNum = getTripTodayDayNum();
+      let items = activeRegion === 'all' ? itineraryData : itineraryData.filter(d => d.region === activeRegion);
+      if (itinSearchQuery) {
+        items = items.filter(d => {
+          const hay = [
+            d.date, d.cityLabel, d.title, d.hotel, d.passTag, d.transport, d.proTip,
+            ...d.details.map(s => `${s.time} ${s.title} ${s.desc} ${s.badge || ''}`),
+            ...d.quickCopies.map(q => `${q.label} ${q.val}`)
+          ].join(' ').toLowerCase();
+          return hay.includes(itinSearchQuery);
+        });
+      }
+
+      if (!items.length) {
+        container.innerHTML = `
+          <div class="card-light rounded-bento p-10 text-center">
+            <div class="text-3xl mb-2">🔎</div>
+            <div class="font-bold text-base">搵唔到符合「${escHtml(itinSearchQuery)}」嘅行程日</div>
+            <button onclick="document.getElementById('itin-search-input').value='';handleItinerarySearch('');filterItinerary('all');" class="mt-4 px-5 py-2 rounded-full bg-appleBlue text-white text-xs font-semibold">重設篩選與搜尋</button>
+          </div>
+        `;
+        return;
+      }
+
+      if (itineraryView === 'gallery') {
+        container.innerHTML = `
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            ${items.map(day => {
+              const preview = day.details.slice(0, 4);
+              const extra = Math.max(0, day.details.length - 4);
+              const isToday = todayNum === day.dayNum;
+              return `
+                <article id="itin-day-${day.dayNum}" onclick="openDayModal(${day.dayNum})" class="card-light ${isToday ? 'today-ring' : ''} rounded-bento overflow-hidden flex flex-col justify-between cursor-pointer group">
+                  <div>
+                    <!-- Bespoke Atmospheric Day Header -->
+                    <div class="${day.art} h-48 p-4 sm:p-5 flex flex-col justify-between text-white relative overflow-hidden">
+                      <div class="absolute -right-4 -bottom-4 text-7xl opacity-15 select-none pointer-events-none transition-transform duration-500 group-hover:scale-110">${day.icon}</div>
+
+                      <div class="relative z-10 flex items-center justify-between gap-2">
+                        <span class="px-3 py-1 rounded-full text-xs font-bold bg-black/50 backdrop-blur-md border border-white/15">
+                          Day ${day.dayNum} · ${day.date} (${day.weekday})
+                        </span>
+                        <span class="px-2.5 py-1 rounded-full text-[10px] font-bold ${day.passTag.includes('★') || day.passTag.includes('637718') ? 'bg-amber-400 text-black' : 'bg-white/15 text-white backdrop-blur-md'}">${day.passTag}</span>
+                      </div>
+
+                      <div class="relative z-10">
+                        <div class="text-[11px] font-semibold text-amber-300 truncate">${day.cityLabel} · 🏨 ${day.hotel}</div>
+                        <h3 class="text-base sm:text-lg font-bold leading-snug mt-0.5">${day.title}</h3>
+                      </div>
+                    </div>
+
+                    <div class="p-5 space-y-2">
+                      ${preview.map(s => `
+                        <div class="flex items-start gap-2.5 text-xs">
+                          <span class="shrink-0 font-mono font-bold text-[11px] px-2 py-0.5 rounded-md bg-pill-subtle text-appleBlue mt-0.5">${s.time}</span>
+                          <span class="leading-snug line-clamp-1 font-medium">${s.title}</span>
+                        </div>
+                      `).join('')}
+                      ${extra > 0 ? `<div class="pt-1 text-[11px] font-semibold text-appleBlue">＋仲有 ${extra} 個時段、交通接駁與貼士…</div>` : ''}
+                    </div>
+                  </div>
+
+                  <div class="px-5 pb-5 pt-1">
+                    <div class="w-full py-2.5 px-4 rounded-full bg-pill-subtle group-hover:bg-appleBlue group-hover:text-white text-xs sm:text-sm font-semibold transition-all flex items-center justify-center gap-1.5">
+                      <span>檢視全 ${day.details.length} 個時段詳程</span>
+                      <span>→</span>
+                    </div>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        `;
+      } else {
+        // FULL EXPANDED TIMELINE VIEW
+        container.innerHTML = `
+          <div class="space-y-8">
+            ${items.map(day => `
+              <article id="itin-day-${day.dayNum}" class="card-light ${todayNum === day.dayNum ? 'today-ring' : ''} rounded-bento overflow-hidden">
+                <div class="${day.art} p-5 sm:p-7 text-white relative overflow-hidden">
+                  <div class="absolute -right-4 -bottom-4 text-8xl opacity-15 select-none pointer-events-none">${day.icon}</div>
+                  <div class="relative z-10">
+                    <div class="flex flex-wrap items-center gap-2 mb-2">
+                      <span class="px-3 py-1 rounded-full text-xs font-bold bg-appleBlue text-white">Day ${day.dayNum} · ${day.date} (${day.weekday})</span>
+                      <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-white/15">${day.cityLabel}</span>
+                      <span class="px-2.5 py-1 rounded-full text-xs font-bold bg-amber-400 text-black">${day.passTag}</span>
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-bold leading-snug">${day.title}</h3>
+                    <p class="text-xs text-white/80 mt-1.5">🏨 住宿：${day.hotel}</p>
+                  </div>
+                </div>
+
+                <div class="p-5 sm:p-8">
+                  ${day.quickCopies.length ? `
+                    <div class="flex flex-wrap gap-2 mb-6">
+                      ${day.quickCopies.map(qc => `
+                        <button onclick="copyText('${qc.val}', '已複製 ${qc.label}')" class="px-3 py-1.5 rounded-full text-xs font-mono font-semibold bg-appleBlue/10 text-appleBlue hover:bg-appleBlue hover:text-white transition">${qc.label} ⧉</button>
+                      `).join('')}
+                    </div>
+                  ` : ''}
+
+                  <div class="space-y-4">
+                    ${day.details.map(step => `
+                      <div class="flex gap-3 sm:gap-5">
+                        <div class="shrink-0 w-14 sm:w-16 font-mono text-xs sm:text-sm font-bold text-appleBlue pt-0.5">${step.time}</div>
+                        <div class="flex-1 pb-4 border-b border-subtle">
+                          <div class="flex flex-wrap items-center gap-2">
+                            <span class="font-bold text-sm sm:text-base leading-snug">${step.title}</span>
+                            ${step.badge ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-600 dark:text-amber-300">${step.badge}</span>` : ''}
+                          </div>
+                          <p class="text-xs sm:text-sm text-sec-muted mt-1 leading-relaxed">${step.desc}</p>
+                        </div>
+                      </div>
+                    `).join('')}
+                  </div>
+
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 mt-6">
+                    <div class="p-4 rounded-2xl bg-pill-subtle">
+                      <div class="text-xs font-bold text-appleBlue mb-1">🚃 當日交通路線</div>
+                      <p class="text-xs sm:text-sm text-sec-muted leading-relaxed">${day.transport}</p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/20">
+                      <div class="text-xs font-bold text-amber-600 dark:text-amber-400 mb-1">💡 內行防中伏貼士</div>
+                      <p class="text-xs sm:text-sm text-sec-muted leading-relaxed">${day.proTip}</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            `).join('')}
+          </div>
+        `;
+      }
+    }
+
+    function openDayModal(dayNum) {
+      const day = itineraryData.find(d => d.dayNum === dayNum);
+      if (!day) return;
+      currentOpenDayNum = dayNum;
+
+      document.getElementById('day-modal-content').innerHTML = `
+        <!-- Generous top padding (pt-16) ensures close button never overlaps title on iPhone -->
+        <div class="${day.art} pt-16 px-5 sm:px-7 pb-6 text-white relative overflow-hidden">
+          <div class="absolute -right-4 -bottom-4 text-8xl opacity-15 select-none pointer-events-none">${day.icon}</div>
+          <div class="relative z-10">
+            <div class="flex flex-wrap items-center gap-2 mb-2.5">
+              <span class="px-3 py-0.5 rounded-full text-xs font-bold bg-appleBlue text-white">Day ${day.dayNum} · ${day.date} (${day.weekday})</span>
+              <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-400 text-black">${day.passTag}</span>
+            </div>
+            <h3 class="text-xl sm:text-2xl font-bold leading-snug break-words">${day.title}</h3>
+            <p class="text-xs text-white/80 mt-1.5">🏨 住宿：${day.hotel}</p>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-7 space-y-6">
+          ${day.quickCopies.length ? `
+            <div class="flex flex-wrap gap-2">
+              ${day.quickCopies.map(qc => `
+                <button onclick="copyText('${qc.val}', '已複製 ${qc.label}')" class="px-3 py-1.5 rounded-full text-xs font-mono font-semibold bg-appleBlue/10 text-appleBlue hover:bg-appleBlue hover:text-white transition">${qc.label} ⧉</button>
+              `).join('')}
+            </div>
+          ` : ''}
+
+          <div class="space-y-4">
+            <h4 class="text-xs font-bold uppercase tracking-widest text-appleBlue">當日完整逐小時詳程（共 ${day.details.length} 項）</h4>
+            ${day.details.map(step => `
+              <div class="flex gap-3 sm:gap-4">
+                <div class="shrink-0 w-14 sm:w-16 font-mono text-xs font-bold text-appleBlue pt-0.5">${step.time}</div>
+                <div class="flex-1 pb-4 border-b border-subtle">
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <span class="font-bold text-sm sm:text-base leading-snug">${step.title}</span>
+                    ${step.badge ? `<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-amber-500/15 text-amber-600 dark:text-amber-300">${step.badge}</span>` : ''}
+                  </div>
+                  <p class="text-xs sm:text-sm text-sec-muted mt-1 leading-relaxed">${step.desc}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div class="p-4 rounded-2xl bg-pill-subtle">
+              <div class="text-xs font-bold text-appleBlue mb-1">🚃 交通路線建議</div>
+              <p class="text-xs text-sec-muted leading-relaxed">${day.transport}</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/20">
+              <div class="text-xs font-bold text-amber-600 dark:text-amber-400 mb-1">💡 內行貼士</div>
+              <p class="text-xs text-sec-muted leading-relaxed">${day.proTip}</p>
+            </div>
+          </div>
+
+          <!-- Day Prev / Next Navigation -->
+          <div class="flex items-center justify-between pt-3 border-t border-subtle">
+            ${dayNum > 1
+              ? `<button onclick="openDayModal(${dayNum - 1})" class="px-4 py-2 rounded-full bg-pill-subtle hover:bg-appleBlue hover:text-white text-xs font-semibold transition">← Day ${dayNum - 1}</button>`
+              : '<span></span>'}
+            <span class="text-xs font-mono text-sec-muted">${dayNum} / 12</span>
+            ${dayNum < 12
+              ? `<button onclick="openDayModal(${dayNum + 1})" class="px-4 py-2 rounded-full bg-pill-subtle hover:bg-appleBlue hover:text-white text-xs font-semibold transition">Day ${dayNum + 1} →</button>`
+              : '<span></span>'}
+          </div>
+        </div>
+      `;
+      openModal('day-modal');
+    }
+
+    /* ----------------------------------------------------------
+       6. 15 CURATED TABELOG HIGH-SCORE GOURMET LIBRARY
+       ---------------------------------------------------------- */
+    const gourmetRestaurants = [
+      {
+        id: 1, area: 'osaka', areaLabel: '大阪・難波',
+        zhName: '肉處 きっしゃん 難波店', jpName: '肉處 きっしゃん なんば店',
+        tabelog: '3.55', distance: '難波高島屋 8F・高津步行 12 分',
+        status: '✓ 已預訂 12/30 19:00', statusStyle: 'bg-emerald-500/25 text-emerald-200 border-emerald-400/40',
+        jpyMin: 8000, jpyMax: 12000,
+        mustOrder: '佐賀牛・松阪牛特選拼盤、厚切牛舌（禁煙獨立包廂 ID: SEA283859）',
+        dishClass: 'dish-wagyu', icon: '🥩', dishTag: '黑毛和牛燒肉'
+      },
+      {
+        id: 2, area: 'kyoto', areaLabel: '京都・寺町通',
+        zhName: '三嶋亭 本店', jpName: '三嶋亭 本店',
+        tabelog: '3.82', distance: '京都市役所前步行 5 分',
+        status: '⏳ 待收付款連結 1/5 13:00', statusStyle: 'bg-amber-400 text-black border-amber-300',
+        jpyMin: 9922, jpyMax: 9922,
+        mustOrder: '百年熟成黑毛和牛壽喜燒午餐（¥9,922/人・女將桌邊手煎 ID: 637718）',
+        dishClass: 'dish-suki', icon: '🍲', dishTag: '百年壽喜燒'
+      },
+      {
+        id: 3, area: 'osaka', areaLabel: '大阪・長堀橋',
+        zhName: '焼肉ホルモン万千', jpName: '焼肉ホルモン万千',
+        tabelog: '3.71', distance: '高津民宿步行約 10 分',
+        status: '💳 禮賓部代訂', statusStyle: 'bg-sky-500/25 text-sky-200 border-sky-400/40',
+        jpyMin: 5500, jpyMax: 8000,
+        mustOrder: '鋪滿蒜蓉鹽燒牛舌（每人限點 1 份）、極鮮橫膈膜',
+        dishClass: 'dish-wagyu', icon: '🔥', dishTag: '百名店炭火燒肉',
+        isConcierge: true
+      },
+      {
+        id: 4, area: 'osaka', areaLabel: '大阪・千日前',
+        zhName: '千とせ 本店（肉吸發源地）', jpName: '千とせ 本店',
+        tabelog: '3.74', distance: '難波站步行 5 分・高津步行 12 分',
+        status: '🏆 百名店・12/30早午餐', statusStyle: 'bg-amber-500/25 text-amber-200 border-amber-400/40',
+        jpyMin: 900, jpyMax: 1450,
+        mustOrder: '元祖肉吸（清甜昆布湯滑牛肉）＋小玉（半熟蛋拌飯）・零遊客劏客價・逢週二休',
+        dishClass: 'dish-ramen', icon: '🍲', dishTag: '大阪靈魂肉吸'
+      },
+      {
+        id: 5, area: 'osaka', areaLabel: '大阪・難波',
+        zhName: '味乃家 本店', jpName: '味乃家 本店',
+        tabelog: '3.65', distance: '難波站步行 3 分',
+        status: '★ 米芝蓮必比登', statusStyle: 'bg-white/15 text-white border-white/25',
+        jpyMin: 1800, jpyMax: 2800,
+        mustOrder: '味乃家綜合大阪燒（高麗菜極多鬆軟）、鐵板蔥燒、日式炒麵',
+        dishClass: 'dish-suki', icon: '🥞', dishTag: '老字號大阪燒'
+      },
+      {
+        id: 6, area: 'osaka', areaLabel: '大阪・福島',
+        zhName: '燃えよ麺助', jpName: '燃えよ麺助',
+        tabelog: '3.88', distance: 'JR 福島站步行 2 分（近梅田）',
+        status: '🏆 Tabelog 百名店', statusStyle: 'bg-amber-500/25 text-amber-200 border-amber-400/40',
+        jpyMin: 1200, jpyMax: 1600,
+        mustOrder: '紀州鴨清湯醬油拉麵（金色鴨油湯頭＋低溫慢煮粉紅鴨胸）',
+        dishClass: 'dish-ramen', icon: '🍜', dishTag: '神級鴨肉拉麵'
+      },
+      {
+        id: 7, area: 'osaka', areaLabel: '大阪・道頓堀',
+        zhName: 'かに道樂 難波本店', jpName: 'かに道楽 道頓堀本店',
+        tabelog: '3.54', distance: '道頓堀地標大蟹旁・高津步行 9 分',
+        status: '★ 經典蟹宴', statusStyle: 'bg-white/15 text-white border-white/25',
+        jpyMin: 6000, jpyMax: 10000,
+        mustOrder: '松葉蟹刺身、炭烤蟹腳、蟹肉釜飯會席料理',
+        dishClass: 'dish-crab', icon: '🦀', dishTag: '松葉蟹懷石'
+      },
+      {
+        id: 8, area: 'kyoto', areaLabel: '京都・宇治',
+        zhName: '中村藤吉 平等院店', jpName: '中村藤吉 平等院店',
+        tabelog: '3.68', distance: '宇治平等院表參道旁（望宇治川）',
+        status: '★ 宇治必食', statusStyle: 'bg-emerald-500/25 text-emerald-200 border-emerald-400/40',
+        jpyMin: 1600, jpyMax: 2500,
+        mustOrder: '宇治川限定生茶啫喱濃抹茶芭菲、手打宇治抹茶蕎麥麵',
+        dishClass: 'dish-matcha', icon: '🍵', dishTag: '百年宇治抹茶'
+      },
+      {
+        id: 9, area: 'kyoto', areaLabel: '京都・四條河原町',
+        zhName: '麵屋 豬一', jpName: '麺屋 猪一',
+        tabelog: '3.78', distance: '河原町站步行 4 分',
+        status: '🏆 米芝蓮必比登', statusStyle: 'bg-amber-500/25 text-amber-200 border-amber-400/40',
+        jpyMin: 1400, jpyMax: 2000,
+        mustOrder: '出汁白醬油和牛拉麵（配現削頂級白とろろ昆布與柚子皮）',
+        dishClass: 'dish-ramen', icon: '🥣', dishTag: '極致清湯拉麵'
+      },
+      {
+        id: 10, area: 'kyoto', areaLabel: '京都・京都站前',
+        zhName: '京都勝牛（京都站前本店）', jpName: '牛カツ京都勝牛 京都駅前店',
+        tabelog: '3.51', distance: '御宿野乃京都七條步行 3 分',
+        status: '★ 就近超方便', statusStyle: 'bg-white/15 text-white border-white/25',
+        jpyMin: 2200, jpyMax: 3500,
+        mustOrder: '60 秒黃金酥炸黑毛和牛炸牛排（配山葵、溫泉蛋與咖哩沾醬）',
+        dishClass: 'dish-katsu', icon: '🍛', dishTag: '60秒炸牛排'
+      },
+      {
+        id: 11, area: 'kobe', areaLabel: '神戶・三宮',
+        zhName: 'Steakland / 吉祥吉 神戶牛鐵板燒', jpName: 'ステーキランド神戸館・吉祥吉',
+        tabelog: '3.56', distance: '神戶蒙特利酒店步行 5 分',
+        status: '★ 神戶牛必食', statusStyle: 'bg-rose-500/25 text-rose-200 border-rose-400/40',
+        jpyMin: 4500, jpyMax: 12000,
+        mustOrder: 'A5 認證神戶牛西冷鐵板燒午市套餐（連焦脆蒜片與炒芽菜）',
+        dishClass: 'dish-wagyu', icon: '🥩', dishTag: '神戶牛鐵板燒'
+      },
+      {
+        id: 12, area: 'kobe', areaLabel: '神戶・元町',
+        zhName: '神戶元町 廣重（神戶牛丼）', jpName: '神戸牛丼 広重',
+        tabelog: '3.67', distance: '三宮／元町步行 7 分',
+        status: '★ 排隊名店', statusStyle: 'bg-white/15 text-white border-white/25',
+        jpyMin: 1800, jpyMax: 2400,
+        mustOrder: '只賣一款：秘製壽喜燒風神戶牛蓋飯（配生蛋黃與熱蔬菜湯）',
+        dishClass: 'dish-suki', icon: '🍚', dishTag: '神戶牛蓋飯'
+      },
+      {
+        id: 13, area: 'kobe', areaLabel: '神戶・三宮',
+        zhName: '歐風料理 もん（百年洋食）', jpName: '欧風料理 もん',
+        tabelog: '3.72', distance: '神戶蒙特利酒店步行 3 分',
+        status: '🏆 百名店・昭和11年', statusStyle: 'bg-amber-500/25 text-amber-200 border-amber-400/40',
+        jpyMin: 3000, jpyMax: 5000,
+        mustOrder: '招牌厚切炸牛排三明治（ビフカツサンド）、法式紅酒燉牛舌',
+        dishClass: 'dish-western', icon: '🥪', dishTag: '百年神戶洋食'
+      },
+      {
+        id: 14, area: 'kobe', areaLabel: '神戶・三宮',
+        zhName: '明石燒 たちばな（橘）', jpName: '明石焼 たちばな 三宮店',
+        tabelog: '3.60', distance: '三宮 Center Plaza B1F・步行 6 分',
+        status: '★ 必試小食', statusStyle: 'bg-white/15 text-white border-white/25',
+        jpyMin: 800, jpyMax: 1200,
+        mustOrder: '鬆軟蛋香玉子燒（10 粒浸入清甜柴魚昆布高湯食，完全唔膩）',
+        dishClass: 'dish-katsu', icon: '🐙', dishTag: '神戶名物明石燒'
+      },
+      {
+        id: 15, area: 'kobe', areaLabel: '姬路・好古園內',
+        zhName: '活水軒（好古園庭園餐廳）', jpName: 'レストラン活水軒',
+        tabelog: '3.48', distance: '姬路城旁・好古園內',
+        status: '★ 1/8 庭園午餐', statusStyle: 'bg-emerald-500/25 text-emerald-200 border-emerald-400/40',
+        jpyMin: 1800, jpyMax: 2800,
+        mustOrder: '姬路名物炭烤星鰻（穴子）飯御膳（望住錦鯉池塘與瀑布用餐）',
+        dishClass: 'dish-seafood', icon: '🐟', dishTag: '庭園景觀穴子飯'
+      }
+    ];
+
+    function filterGourmet(area) {
+      activeGourmetArea = area;
+      document.querySelectorAll('.gourmet-filter-btn').forEach(btn => {
+        if (btn.dataset.garea === area) {
+          btn.className = 'gourmet-filter-btn px-3.5 py-2 rounded-full text-xs font-semibold bg-white text-black transition whitespace-nowrap';
+        } else {
+          btn.className = 'gourmet-filter-btn px-3.5 py-2 rounded-full text-xs font-medium text-neutral-300 hover:text-white transition whitespace-nowrap';
+        }
+      });
+      renderGourmet();
+    }
+
+    function sortGourmet(mode) {
+      activeGourmetSort = mode || 'default';
+      renderGourmet();
+    }
+
+    function renderGourmet() {
+      let list = activeGourmetArea === 'all'
+        ? [...gourmetRestaurants]
+        : gourmetRestaurants.filter(r => r.area === activeGourmetArea);
+
+      if (activeGourmetSort === 'rating') {
+        list.sort((a, b) => (parseFloat(b.tabelog) || 0) - (parseFloat(a.tabelog) || 0));
+      } else if (activeGourmetSort === 'priceAsc') {
+        list.sort((a, b) => a.jpyMin - b.jpyMin);
+      } else if (activeGourmetSort === 'priceDesc') {
+        list.sort((a, b) => b.jpyMax - a.jpyMax);
+      }
+
+      document.getElementById('gourmet-grid').innerHTML = list.map(r => {
+        const hkdMin = Math.round(r.jpyMin * liveRate);
+        const hkdMax = Math.round(r.jpyMax * liveRate);
+        const jpyStr = r.jpyMin === r.jpyMax
+          ? `¥${r.jpyMin.toLocaleString()}`
+          : `¥${r.jpyMin.toLocaleString()}–¥${r.jpyMax.toLocaleString()}`;
+        const hkdStr = r.jpyMin === r.jpyMax
+          ? `≈ HK$${hkdMin}`
+          : `≈ HK$${hkdMin}–$${hkdMax}`;
+        const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(r.jpName + ' ' + r.areaLabel)}`;
+
+        return `
+          <article class="card-dark rounded-bento overflow-hidden flex flex-col justify-between group">
+            <div>
+              <!-- Bespoke Dish-Matched Header Banner (Zero Broken/Mismatched Photos) -->
+              <div class="${r.dishClass} p-5 text-white relative overflow-hidden">
+                <div class="absolute -right-3 -bottom-3 text-7xl opacity-20 select-none pointer-events-none transition-transform duration-500 group-hover:scale-110">${r.icon}</div>
+
+                <div class="relative z-10 flex items-center justify-between gap-2 mb-3">
+                  <span class="px-2.5 py-1 rounded-full text-[10px] font-bold border ${r.statusStyle}">${r.status}</span>
+                  <span class="px-2.5 py-1 rounded-full text-[11px] font-mono font-bold bg-black/50 border border-amber-400/40 text-amber-300">★ Tabelog ${r.tabelog}</span>
+                </div>
+
+                <div class="relative z-10 flex items-center gap-2 text-[11px] text-white/80 font-medium">
+                  <span>${r.icon} ${r.dishTag}</span>
+                  <span>·</span>
+                  <span>${r.areaLabel}</span>
+                </div>
+                <h3 class="relative z-10 text-lg font-bold text-white mt-0.5 leading-snug">${r.zhName}</h3>
+                <p class="relative z-10 text-[11px] text-white/70 font-mono truncate">${r.jpName}</p>
+              </div>
+
+              <!-- Card Body -->
+              <div class="p-5 space-y-3">
+                <div class="flex items-center justify-between gap-2 text-xs pb-3 border-b border-white/10">
+                  <span class="text-neutral-400">📍 ${r.distance}</span>
+                </div>
+
+                <!-- Live Auto-Converted Price Row -->
+                <div class="flex items-center justify-between bg-white/[0.04] rounded-xl px-3 py-2 border border-white/10">
+                  <span class="text-xs font-mono text-neutral-300">${jpyStr}<span class="text-[10px] text-neutral-500"> /人</span></span>
+                  <span class="text-xs font-mono font-bold text-emerald-400">${hkdStr}</span>
+                </div>
+
+                <p class="text-xs text-neutral-300 leading-relaxed">
+                  <strong class="text-amber-300">必點：</strong>${r.mustOrder}
+                </p>
+              </div>
+            </div>
+
+            <!-- Action Footer -->
+            <div class="px-5 pb-5 pt-1 space-y-2">
+              ${r.isConcierge ? `
+                <button onclick="openModal('concierge-modal')" class="w-full py-2.5 px-4 rounded-full bg-amber-400 hover:bg-amber-300 text-black font-bold text-xs transition active:scale-95">
+                  💳 用 MMPOWER 禮賓部免費代訂 →
+                </button>
+              ` : ''}
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="copyText('${r.jpName}', '已複製日文店名：${r.jpName}')" class="py-2 px-3 rounded-full bg-white/10 hover:bg-white/20 text-white text-[11px] font-semibold border border-white/10 transition active:scale-95">
+                  複製日文店名 ⧉
+                </button>
+                <a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" class="py-2 px-3 rounded-full bg-appleBlue/90 hover:bg-appleBlue text-white text-[11px] font-semibold text-center transition active:scale-95">
+                  Google Maps ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    /* ----------------------------------------------------------
+       7. TOOLBOX: CHECKLIST + ACTIVITY RING + JAPANESE PHRASES
+       ---------------------------------------------------------- */
+    const checklistItems = [
+      { id: 'ck1', title: '留意 Gmail 並完成三嶋亭本店 (ID: 637718) ¥19,844 預付付款', sub: '收到付款連結後盡快用 MMPOWER 完成付款先算正式鎖位' },
+      { id: 'ck2', title: '填妥 Visit Japan Web 入境與海關申報並截圖 QR Code', sub: '12/30 紅眼機 06:10 抵 KIX T2 秒速過關必備' },
+      { id: 'ck3', title: '下載 Travel Contents App 綁定 3 套樂享 Pass（訂單 1359050152125904 · PIN 6883）', sub: '緊記 1月3日前切勿誤掃第 1 & 2 套 QR Code' },
+      { id: 'ck4', title: '1月1日帶正本護照／身分證赴 VASARA 和服體驗 (ID: 625980)', sub: '現場核對身分必備，並準備低領保暖 Heattech 與暖包' },
+      { id: 'ck5', title: '聯絡恒生 MMPOWER Mastercard 禮賓部代訂「焼肉ホルモン万千」', sub: '長堀橋百名店只受電話預訂，建議約 1/2 20:00（逢週一休）' },
+      { id: 'ck6', title: '出發前覆核「神戶布引香草園」冬季纜車例行檢修日期', sub: '如 1/7 檢修停駛，即改用 Pass 兌換「神戶浪漫協奏曲號觀光船」' },
+      { id: 'ck7', title: '預備厚實保暖襪及易穿脫波鞋登姬路城大天守', sub: '1/8 登天守須脫鞋行六層木樓梯，冬季木地板極冰腳' },
+      { id: 'ck8', title: '核對 Peach (2ZPZEY) 手提 7kg 與託運額度＋確認日本數據漫遊/eSIM', sub: '帶定手提電子磅，1/10 神戶蒙特利退房前先秤重' }
+    ];
+
+    let checklistState = {};
+    try {
+      checklistState = JSON.parse(safeGetStorage('kansai_pro_checklist_v3', '{}')) || {};
+    } catch (e) { checklistState = {}; }
+
+    function renderChecklist() {
+      let done = 0;
+      document.getElementById('checklist-list').innerHTML = checklistItems.map(item => {
+        const checked = !!checklistState[item.id];
+        if (checked) done++;
+        return `
+          <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-pill-subtle cursor-pointer transition hover:scale-[1.005] ${checked ? 'opacity-60' : ''}">
+            <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleCheck('${item.id}')" class="mt-0.5 w-5 h-5 rounded-full accent-appleBlue cursor-pointer shrink-0" />
+            <div class="flex-1">
+              <div class="text-xs sm:text-sm font-semibold leading-snug ${checked ? 'line-through text-sec-muted' : ''}">${item.title}</div>
+              <div class="text-[11px] text-sec-muted mt-0.5 leading-relaxed">${item.sub}</div>
+            </div>
+          </label>
+        `;
+      }).join('');
+
+      const total = checklistItems.length;
+      const pct = Math.round((done / total) * 100);
+      const circ = 2 * Math.PI * 32;
+      document.getElementById('activity-ring-circle').style.strokeDashoffset = (circ - (pct / 100) * circ).toFixed(2);
+      document.getElementById('ring-percent').textContent = `${pct}%`;
+      document.getElementById('ring-count').textContent = `${done}/${total}`;
+    }
+
+    function toggleCheck(id) {
+      checklistState[id] = !checklistState[id];
+      safeSetStorage('kansai_pro_checklist_v3', JSON.stringify(checklistState));
+      renderChecklist();
+    }
+
+    function resetChecklist() {
+      checklistState = {};
+      safeSetStorage('kansai_pro_checklist_v3', '{}');
+      renderChecklist();
+      showToast('已重設出發前清單');
+    }
+
+    const jpPhrases = [
+      { tag: '🍽️ 餐廳報到', zh: '我有預約，姓 NG，呢個係預約編號', jp: 'すみません、予約しているNG（ウー）です。こちらが予約番号です。' },
+      { tag: '🧳 酒店寄行李', zh: '入住前／退房後可唔可以暫存行李？', jp: 'チェックイン前（チェックアウト後）に、荷物を預かっていただけますか？' },
+      { tag: '🛍️ 免稅退稅', zh: '請問可以辦理免稅（Tax-Free）嗎？', jp: 'すみません、免税（タックスフリー）はできますか？' },
+      { tag: '💳 碌卡揀日圓', zh: '請用日圓（JPY）結算，唔該晒', jp: 'クレジットカードで、日本円（JPY）決済でお願いします。' },
+      { tag: '🔥 和牛點餐', zh: '請問今日最推薦邊款和牛部位？', jp: '今日のおすすめの和牛部位はどれですか？' }
+    ];
+
+    function renderJpPhrases() {
+      document.getElementById('jp-phrases-list').innerHTML = jpPhrases.map((p, i) => `
+        <button onclick="copyText(jpPhrases[${i}].jp, '已複製日文：${p.tag}')" class="w-full text-left p-3.5 rounded-2xl bg-pill-subtle hover:ring-2 hover:ring-appleBlue transition">
+          <div class="flex items-center justify-between text-xs font-bold mb-1">
+            <span>${p.tag} · ${p.zh}</span>
+            <span class="text-appleBlue shrink-0 ml-2">複製 ⧉</span>
+          </div>
+          <p class="text-xs font-medium text-sec-muted leading-relaxed">${p.jp}</p>
+        </button>
+      `).join('');
+    }
+
+    /* ----------------------------------------------------------
+       7B. V2 LIVE KANSAI WEATHER + WINTER LAYERING ADVISOR
+       ---------------------------------------------------------- */
+    const kansaiCities = [
+      { key: 'osaka', name: '大阪 Osaka', dates: '12/30–1/4 (5晚)', lat: 34.6937, lon: 135.5023, fallback: { temp: 9, feels: 6, code: 1, wind: 11, days: [{ hi: 10, lo: 3, rain: 10 }, { hi: 9, lo: 2, rain: 20 }, { hi: 11, lo: 4, rain: 10 }] } },
+      { key: 'kyoto', name: '京都 Kyoto', dates: '1/5–1/6 (2晚)',   lat: 35.0116, lon: 135.7681, fallback: { temp: 7, feels: 4, code: 2, wind: 9,  days: [{ hi: 8, lo: 1, rain: 20 }, { hi: 7, lo: 0, rain: 30 }, { hi: 9, lo: 2, rain: 15 }] } },
+      { key: 'kobe',  name: '神戶 Kobe',  dates: '1/7–1/10 (3晚)',  lat: 34.6901, lon: 135.1956, fallback: { temp: 8, feels: 5, code: 1, wind: 14, days: [{ hi: 9, lo: 3, rain: 10 }, { hi: 8, lo: 2, rain: 20 }, { hi: 10, lo: 4, rain: 10 }] } }
+    ];
+
+    function wxMeta(code) {
+      if (code === 0) return { icon: '☀️', label: '晴朗清澈' };
+      if (code <= 3)  return { icon: '⛅', label: '晴間多雲' };
+      if (code <= 48) return { icon: '🌫️', label: '薄霧微涼' };
+      if (code <= 67) return { icon: '🌧️', label: '有雨帶遮' };
+      if (code <= 77) return { icon: '❄️', label: '降雪嚴寒' };
+      if (code <= 82) return { icon: '🌦️', label: '陣雨' };
+      if (code <= 86) return { icon: '🌨️', label: '陣雪' };
+      return { icon: '⛈️', label: '雷雨' };
+    }
+
+    function outfitAdvice(feelsC) {
+      if (feelsC <= 3) return { badge: '🧣 重裝保暖', tip: '極暖 Heattech ＋ 羊毛/抓毛絨 ＋ 防風羽絨 ＋ 頸巾手套暖包' };
+      if (feelsC <= 8) return { badge: '🧥 標準冬裝', tip: 'Heattech 打底 ＋ 針織毛衣 ＋ 羽絨或厚羊毛大褸（室內有暖氣易除）' };
+      if (feelsC <= 13) return { badge: '🧶 洋蔥穿搭', tip: '長袖衛衣/薄針織 ＋ 防風大褸，行街入商場唔會焗汗' };
+      return { badge: '🌤️ 輕便微涼', tip: '薄長袖配輕便風褸或西裝褸即可' };
+    }
+
+    async function fetchKansaiWeather() {
+      const grid = document.getElementById('weather-grid');
+      const note = document.getElementById('weather-note');
+      if (!grid) return;
+
+      const results = await Promise.all(kansaiCities.map(async c => {
+        const ctrl = new AbortController();
+        const timer = setTimeout(() => ctrl.abort(), 5000);
+        try {
+          const url = `https://api.open-meteo.com/v1/forecast?latitude=${c.lat}&longitude=${c.lon}&current=temperature_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo&forecast_days=3`;
+          const res = await fetch(url, { signal: ctrl.signal });
+          clearTimeout(timer);
+          if (!res.ok) throw new Error('wx http');
+          const d = await res.json();
+          return {
+            ...c, live: true,
+            temp: Math.round(d.current.temperature_2m),
+            feels: Math.round(d.current.apparent_temperature),
+            code: d.current.weather_code,
+            wind: Math.round(d.current.wind_speed_10m),
+            days: [0, 1, 2].map(i => ({
+              hi: Math.round(d.daily.temperature_2m_max[i]),
+              lo: Math.round(d.daily.temperature_2m_min[i]),
+              rain: d.daily.precipitation_probability_max[i] ?? 0,
+              code: d.daily.weather_code[i]
+            }))
+          };
+        } catch (e) {
+          clearTimeout(timer);
+          return { ...c, live: false, ...c.fallback };
+        }
+      }));
+
+      const anyLive = results.some(r => r.live);
+      if (note) {
+        note.textContent = anyLive
+          ? '🟢 已同步 Open-Meteo 日本氣象廳實時天氣（JST 時區）・自動計算洋蔥式著衫建議'
+          : '🟠 離線模式：顯示關西 12月–1月冬季常年平均氣溫與著衫建議';
+      }
+
+      const dayLabels = ['今日', '明日', '後日'];
+      grid.innerHTML = results.map(r => {
+        const meta = wxMeta(r.code);
+        const wear = outfitAdvice(r.feels);
+        return `
+          <article class="wx-card card-dark rounded-bento p-5 sm:p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <div>
+                  <span class="text-[10px] font-bold uppercase tracking-wider text-sky-300">${r.dates}</span>
+                  <h3 class="text-lg font-bold text-white">${r.name}</h3>
+                </div>
+                <span class="text-3xl">${meta.icon}</span>
+              </div>
+
+              <div class="flex items-baseline justify-between gap-2 pb-4 border-b border-white/10">
+                <div class="flex items-baseline gap-2">
+                  <span class="text-4xl font-extrabold text-white tabular-nums">${r.temp}°C</span>
+                  <span class="text-xs text-neutral-400">體感 ${r.feels}°C</span>
+                </div>
+                <div class="text-right text-[11px] text-neutral-300">
+                  <div>${meta.label}</div>
+                  <div class="text-neutral-500">風速 ${r.wind} km/h</div>
+                </div>
+              </div>
+
+              <!-- 3-Day Mini Forecast -->
+              <div class="grid grid-cols-3 gap-2 my-3.5 text-center">
+                ${r.days.map((fd, idx) => `
+                  <div class="rounded-xl bg-white/[0.04] border border-white/10 py-2 px-1.5">
+                    <div class="text-[10px] text-neutral-400">${dayLabels[idx]}</div>
+                    <div class="text-xs font-bold text-white tabular-nums mt-0.5">${fd.hi}° / <span class="text-sky-300">${fd.lo}°</span></div>
+                    <div class="text-[10px] text-sky-200/80 mt-0.5">💧${fd.rain}%</div>
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="p-3 rounded-2xl bg-amber-400/10 border border-amber-400/25 text-xs">
+              <div class="font-bold text-amber-300 mb-0.5">${wear.badge}</div>
+              <p class="text-[11px] text-neutral-300 leading-relaxed">${wear.tip}</p>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    /* ----------------------------------------------------------
+       7C. V2 POCKET JPY/HKD SPEND LEDGER (LOCALSTORAGE)
+       ---------------------------------------------------------- */
+    let ledgerItems = [];
+    try {
+      ledgerItems = JSON.parse(safeGetStorage('kansai_pro_ledger_v2', '[]')) || [];
+    } catch (e) { ledgerItems = []; }
+
+    function calcLedgerHkd(jpy, method) {
+      const base = jpy * liveRate;
+      if (method === 'mmpower_fx') {
+        const net = base * (1 + 0.0195 - 0.06);
+        const saved = (base * 1.0195) - net;
+        return { net, saved, tag: '💳 MMPOWER 海外' };
+      }
+      if (method === 'mmpower_online') {
+        const net = base * 0.95;
+        const saved = base - net;
+        return { net, saved, tag: '🌐 MMPOWER 網購' };
+      }
+      return { net: base, saved: 0, tag: '💴 現金 JPY' };
+    }
+
+    function renderLedger() {
+      const listEl = document.getElementById('ledger-list');
+      if (!listEl) return;
+
+      let totalJpy = 0;
+      let totalHkd = 0;
+      let totalSaved = 0;
+
+      if (!ledgerItems.length) {
+        listEl.innerHTML = `
+          <div class="p-5 rounded-2xl bg-pill-subtle text-center text-xs text-sec-muted">
+            暫時未有消費記錄 · 試吓輸入第一筆（例如：三嶋亭壽喜燒 ¥19844）即時睇淨回贈實付！
+          </div>
+        `;
+      } else {
+        listEl.innerHTML = ledgerItems.map(item => {
+          const c = calcLedgerHkd(item.jpy, item.method);
+          totalJpy += item.jpy;
+          totalHkd += c.net;
+          totalSaved += c.saved;
+          return `
+            <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-pill-subtle border border-subtle">
+              <div class="min-w-0">
+                <div class="flex items-center gap-2">
+                  <span class="font-bold text-xs sm:text-sm truncate">${escHtml(item.title)}</span>
+                  <span class="text-[10px] px-2 py-0.5 rounded-full bg-appleBlue/15 text-appleBlue font-semibold shrink-0">${c.tag}</span>
+                </div>
+                <div class="text-[11px] text-sec-muted font-mono mt-0.5">${item.time}</div>
+              </div>
+              <div class="flex items-center gap-3 shrink-0">
+                <div class="text-right font-mono">
+                  <div class="text-xs sm:text-sm font-bold">¥${item.jpy.toLocaleString()}</div>
+                  <div class="text-[11px] font-semibold text-emerald-500">HK$${c.net.toFixed(1)}</div>
+                </div>
+                <button onclick="deleteLedgerItem('${item.id}')" aria-label="刪除" class="w-7 h-7 rounded-full bg-rose-500/15 hover:bg-rose-500 text-rose-500 hover:text-white text-xs font-bold transition flex items-center justify-center">✕</button>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      document.getElementById('ledger-total-jpy').textContent = `¥${totalJpy.toLocaleString()}`;
+      document.getElementById('ledger-total-hkd').textContent = `HK$${totalHkd.toFixed(1)}`;
+      document.getElementById('ledger-total-saved').textContent = `+HK$${totalSaved.toFixed(1)}`;
+      document.getElementById('ledger-count-label').textContent = `共 ${ledgerItems.length} 筆記錄（匯率按 ${liveRate.toFixed(4)} 實時折算）`;
+    }
+
+    function addLedgerItem(e) {
+      e.preventDefault();
+      const titleInput = document.getElementById('ledger-title');
+      const jpyInput = document.getElementById('ledger-jpy');
+      const methodInput = document.getElementById('ledger-method');
+      const title = titleInput.value.trim();
+      const jpy = Math.round(parseFloat(jpyInput.value) || 0);
+      if (!title || jpy <= 0) return;
+
+      const stamp = new Intl.DateTimeFormat('zh-HK', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+      ledgerItems.unshift({
+        id: 'lg_' + Date.now(),
+        title,
+        jpy,
+        method: methodInput.value,
+        time: stamp
+      });
+      safeSetStorage('kansai_pro_ledger_v2', JSON.stringify(ledgerItems));
+      titleInput.value = '';
+      jpyInput.value = '';
+      renderLedger();
+      showToast(`已記一筆：${title} (¥${jpy.toLocaleString()})`);
+    }
+
+    function deleteLedgerItem(id) {
+      ledgerItems = ledgerItems.filter(x => x.id !== id);
+      safeSetStorage('kansai_pro_ledger_v2', JSON.stringify(ledgerItems));
+      renderLedger();
+    }
+
+    function clearLedger() {
+      if (!ledgerItems.length) return;
+      ledgerItems = [];
+      safeSetStorage('kansai_pro_ledger_v2', '[]');
+      renderLedger();
+      showToast('已清空隨身記帳簿');
+    }
+
+    function copyLedgerSummary() {
+      if (!ledgerItems.length) {
+        showToast('暫時未有消費記錄可複製');
+        return;
+      }
+      let sumJpy = 0, sumHkd = 0;
+      const lines = ledgerItems.map((it, idx) => {
+        const c = calcLedgerHkd(it.jpy, it.method);
+        sumJpy += it.jpy;
+        sumHkd += c.net;
+        return `${idx + 1}. ${it.title}｜¥${it.jpy.toLocaleString()} ≈ HK$${c.net.toFixed(1)} (${c.tag})`;
+      });
+      const text = `🇯🇵 Kansai 26–27 消費帳單摘要\n${lines.join('\n')}\n──────────────\n總計：¥${sumJpy.toLocaleString()}｜淨實付 HK$${sumHkd.toFixed(1)}（匯率 ${liveRate.toFixed(4)}）`;
+      copyText(text, '已複製完整消費帳單摘要！');
+    }
+
+    /* ----------------------------------------------------------
+       MODALS, KEYBOARD NAV, SNOW CANVAS, SPOTLIGHT & SCROLLSPY
+       ---------------------------------------------------------- */
+    function openModal(id) {
+      const el = document.getElementById(id);
+      el.classList.remove('hidden');
+      el.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      el.classList.add('hidden');
+      el.classList.remove('flex');
+      if (id === 'day-modal') currentOpenDayNum = null;
+      document.body.style.overflow = '';
+    }
+
+    function closeModalOnBackdrop(e, id) {
+      if (e.target.id === id) closeModal(id);
+    }
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        ['taxi-modal', 'day-modal', 'concierge-modal'].forEach(closeModal);
+      } else if (currentOpenDayNum !== null && !document.getElementById('day-modal').classList.contains('hidden')) {
+        if (e.key === 'ArrowLeft' && currentOpenDayNum > 1) openDayModal(currentOpenDayNum - 1);
+        if (e.key === 'ArrowRight' && currentOpenDayNum < 12) openDayModal(currentOpenDayNum + 1);
+      }
+    });
+
+    function initScrollReveal() {
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
+      document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+    }
+
+    function initCardSpotlight() {
+      document.addEventListener('pointermove', e => {
+        const card = e.target.closest('.card-light, .card-dark');
+        if (!card) return;
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+      }, { passive: true });
+    }
+
+    function initSnowCanvas() {
+      const canvas = document.getElementById('snow-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let w = 0, h = 0;
+      const flakes = [];
+      const FLAKES = 46;
+
+      function resize() {
+        w = canvas.width = canvas.offsetWidth || window.innerWidth;
+        h = canvas.height = canvas.offsetHeight || window.innerHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize, { passive: true });
+
+      for (let i = 0; i < FLAKES; i++) {
+        flakes.push({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          r: Math.random() * 2.1 + 0.7,
+          vy: Math.random() * 0.55 + 0.25,
+          vx: (Math.random() - 0.5) * 0.35,
+          a: Math.random() * 0.45 + 0.18
+        });
+      }
+
+      function draw() {
+        if (window.scrollY < window.innerHeight * 1.1) {
+          ctx.clearRect(0, 0, w, h);
+          for (const f of flakes) {
+            f.y += f.vy;
+            f.x += f.vx + Math.sin(f.y * 0.012) * 0.18;
+            if (f.y > h) { f.y = -4; f.x = Math.random() * w; }
+            if (f.x > w) f.x = 0;
+            if (f.x < 0) f.x = w;
+            ctx.beginPath();
+            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            ctx.fillStyle = `rgba(255,255,255,${f.a})`;
+            ctx.fill();
+          }
+        }
+        requestAnimationFrame(draw);
+      }
+      requestAnimationFrame(draw);
+    }
+
+    const navSectionIds = ['bento', 'weather', 'fx-engine', 'pass-simulator', 'itinerary', 'gourmet', 'toolbox'];
+    window.addEventListener('scroll', () => {
+      const sy = window.scrollY;
+      const layer = document.getElementById('hero-art-layer');
+      if (layer && sy < window.innerHeight) {
+        layer.style.transform = `translate3d(0, ${sy * 0.18}px, 0)`;
+      }
+
+      // Top scroll progress bar
+      const prog = document.getElementById('scroll-progress');
+      if (prog) {
+        const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+        prog.style.width = `${Math.min(100, (sy / maxScroll) * 100).toFixed(1)}%`;
+      }
+
+      // Floating action dock
+      const dock = document.getElementById('fab-dock');
+      if (dock) {
+        if (sy > 420) dock.classList.remove('hidden-dock');
+        else dock.classList.add('hidden-dock');
+      }
+
+      // Active section scrollspy
+      let currentSec = '';
+      for (const id of navSectionIds) {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= 140) currentSec = id;
+      }
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${currentSec}`);
+      });
+    }, { passive: true });
+
+    /* ----------------------------------------------------------
+       BOOTSTRAP APP
+       ---------------------------------------------------------- */
+    window.addEventListener('DOMContentLoaded', () => {
+      const savedTheme = safeGetStorage('kansai_pro_theme', 'keynote');
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      updateThemeUI(savedTheme);
+
+      updateCountdown();
+      updateDualClocks();
+      setInterval(() => {
+        updateCountdown();
+        updateDualClocks();
+      }, 1000);
+
+      switchHotelTab('osaka');
+      renderDayJumpStrip();
+      renderPassSimulator();
+      renderItinerary();
+      renderGourmet();
+      renderChecklist();
+      renderJpPhrases();
+      renderLedger();
+      recalcFX();
+      fetchLiveExchangeRate();
+      fetchKansaiWeather();
+      initScrollReveal();
+      initCardSpotlight();
+      initSnowCanvas();
+    });
+  </script>
+</body>
+</html>
